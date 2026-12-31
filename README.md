@@ -1,61 +1,77 @@
 <div align="center">
 
+<img src="src/main/resources/assets/wildbonds/textures/item/atlas.png" alt="" width="64">
+
 # Wild Bonds
 
-**Crie linhagens, acompanhe os filhotes e explore o mundo com seus companheiros.**
+**Crie híbridos, acompanhe gerações e explore o mundo montado nas suas criaturas.**
 
-Minecraft Java 1.21.1 · Fabric · Java 21 · Alpha 137
+Minecraft Java 1.21.1 · Fabric · Java 21
 
-[Instalação](#instalação) · [Contribuir](CONTRIBUTING.md) · [Manual técnico](LEIA-ME-LLM.md) · [Roadmap](ROADMAP.md) · [Licença](LICENSE)
+[**Baixar a Alpha 137**](https://github.com/Fallzz16/wild-bonds/releases/tag/v0.4.0-alpha.137) · [**Encontrar uma primeira tarefa**](#primeiras-tarefas) · [Manual técnico](LEIA-ME-LLM.md)
+
+[![Wild Bonds CI](https://github.com/Fallzz16/wild-bonds/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Fallzz16/wild-bonds/actions/workflows/ci.yml)
 
 </div>
 
 | Melado | Abismo | Cabranha |
 |:---:|:---:|:---:|
-| ![Estudos do Melado em quatro ângulos](docs/galeria/melado.png) | ![Estudos do Abismo em quatro ângulos](docs/galeria/abismo.png) | ![Estudos da Cabranha em quatro ângulos](docs/galeria/cabranha.png) |
+| ![Modelo do Melado em quatro ângulos](docs/galeria/melado.png) | ![Modelo do Abismo em quatro ângulos](docs/galeria/abismo.png) | ![Modelo da Cabranha em quatro ângulos](docs/galeria/cabranha.png) |
 | Vaca × abelha | Cabra × morcego | Aranha × cabra |
 
-*Estudos visuais do atlas do projeto. A aparência no jogo varia conforme a versão e a genética.*
+## Da primeira cruza à sua própria linhagem
 
-Wild Bonds acrescenta vínculos, reprodução, genética, trabalho e montarias ao Minecraft Java. Uma vaca e uma abelha podem gerar um Melado. Duas criaturas da mesma linhagem podem transmitir características aos descendentes. A prancheta mostra a ficha do animal e o Atlas acompanha as descobertas.
+- **Crie e acompanhe.** Escolha os pais, prepare o ninho e acompanhe o cortejo, a incubação e o crescimento. As linhagens passam atributos e variações aos filhotes.
+- **Conheça seus animais.** Consulte a ficha individual com a prancheta e acompanhe descobertas, retratos e parentescos no Atlas.
+- **Explore e trabalhe com seus companheiros.** Monte criaturas por terra, ar, água e paredes. Use equipamentos e organize tarefas dos animais, como pesca e entrega de recursos.
+- **Descubra os épicos.** Cada um tem uma habilidade própria. O Nautilarca leva até uma sala dentro da concha.
 
-- **Criação** com cortejo, gestação, incubação, filhotes e crescimento.
-- **Genética** com variações individuais e atributos físicos. O treino é individual.
-- **Manejo** com equipamentos, ações de cuidado, tarefas e entrega de recursos.
-- **Exploração** por terra, água, paredes e ar, com apoios e movimentos por anatomia.
-- **Épicos** com habilidades e formas próprias de montar. O Nautilarca leva uma sala dentro da concha.
-
-A Alpha 137 tem 605 formas cadastradas. No ensaio de trajetória, 575 aceitaram a montaria em condições preparadas. Isso não garante que um animal selvagem, jovem ou sem equipamento aceite um piloto. Veja o [índice de formas e a cobertura](LEIA-ME-LLM.md).
+A Alpha 137 registra **605 formas**. Em um ensaio com adultos equipados e em condições preparadas, **575** aceitaram a montaria. Confira os perfis e a cobertura no [índice de formas](LEIA-ME-LLM.md).
 
 ## Instalação
 
-1. Faça backup do mundo. Use Minecraft Java **1.21.1**, Java **21**, Fabric Loader **0.16.14** e Fabric API **0.115.6+1.21.1** como versões de referência.
-2. Na seção **Releases** deste repositório, baixe o JAR de jogo do lançamento desejado. Se ainda não houver release, siga a compilação abaixo.
-3. Coloque o JAR e o Fabric API em `mods/`. Use a mesma versão do Wild Bonds no cliente e no servidor. Mantenha apenas uma cópia do mod.
-4. Experimente primeiro em um mundo de teste. Consulte **Opções → Controles** para conferir as teclas do Wild Bonds.
+1. Configure **Minecraft Java 1.21.1**, **Java 21**, **Fabric Loader 0.16.14** e **Fabric API 0.115.6+1.21.1**.
+2. Baixe o **JAR** na [página da Alpha 137](https://github.com/Fallzz16/wild-bonds/releases/tag/v0.4.0-alpha.137) e coloque-o junto da Fabric API em `mods/`. Use a mesma versão no servidor e nos clientes. Remova JARs antigos do Wild Bonds.
+3. Faça uma cópia de segurança do seu mundo antes de atualizar. Experimente a prévia em um mundo de teste e veja os atalhos em **Opções → Controles**.
 
-## Compilar
+## Primeiras tarefas
 
-Na raiz do projeto, com JDK 21 disponível, escolha o comando do seu sistema.
+| Área | Por onde começar |
+|---|---|
+| Código | [Cobrir níveis fora da faixa em GrowthCurve](https://github.com/Fallzz16/wild-bonds/issues/1) |
+| Modelo | [Simplificar um detalhe do abdômen da Cabranha](https://github.com/Fallzz16/wild-bonds/issues/2) |
+| Animação | [Suavizar o fim do pouso do Arara](https://github.com/Fallzz16/wild-bonds/issues/3) |
+| Tradução | [Traduzir oito controles para inglês](https://github.com/Fallzz16/wild-bonds/issues/4) |
+
+Veja quais [tarefas para iniciantes ainda estão abertas](https://github.com/Fallzz16/wild-bonds/issues?q=is%3Aissue%20is%3Aopen%20label%3A%22good%20first%20issue%22). Ao escolher uma, deixe um comentário na issue para facilitar a coordenação. Depois, faça um fork e abra um pull request seguindo o [guia de contribuição](CONTRIBUTING.md), o [CLA](CLA.md) e o [código de conduta](CODE_OF_CONDUCT.md).
+
+[Relatar um problema ou propor uma melhoria](https://github.com/Fallzz16/wild-bonds/issues/new/choose) · [Conversar com a comunidade](https://github.com/Fallzz16/wild-bonds/discussions) · [Relatar uma vulnerabilidade em particular](SECURITY.md)
+
+<details>
+<summary><strong>Compilar e testar com JDK 21</strong></summary>
+
+**Windows**
 
 ```powershell
 .\gradlew.bat test remapJar
 ```
 
+**Linux e macOS**
+
 ```sh
 ./gradlew test remapJar
 ```
 
-O JAR de jogo fica em `build/libs/`. O comando também executa os testes unitários e inicia um servidor temporário para os GameTests do Fabric. A primeira execução requer internet. Bibliotecas e jogo são resolvidos pelas ferramentas de desenvolvimento. Não envie caches, saves, dependências ou versões modificadas do jogo.
+O JAR fica em `build/libs/`. O comando executa os testes unitários e os GameTests do Fabric em um servidor temporário. A primeira compilação precisa de internet para resolver o jogo e as dependências.
 
-## Participar
+[Manual técnico](LEIA-ME-LLM.md) · [Planejamento](ROADMAP.md) · [Histórico](CHANGELOG.md)
 
-Use **Issues → New issue** para relatar um problema, propor uma melhoria ou solicitar permissão de uso. Para contribuir com código, arte, tradução ou documentação, leia [CONTRIBUTING.md](CONTRIBUTING.md), [o acordo de contribuição](CLA.md) e o [código de conduta](CODE_OF_CONDUCT.md). Para falhas de segurança, use [o canal privado](SECURITY.md).
+</details>
 
 ## Direitos de uso
 
-A [Wild Bonds Community License 1.0](LICENSE) permite jogar, estudar, contribuir, fazer modificações privadas e usar o JAR oficial intacto em modpacks gratuitos com créditos e link oficial. A [licença de recursos criativos](ASSETS_LICENSE.md) detalha vídeos, transmissões e uso de arte. Republicação avulsa, venda e distribuição pública de versões modificadas exigem autorização, ressalvadas as permissões independentes aplicáveis.
+A [Wild Bonds Community License 1.0](LICENSE) permite jogar, estudar, contribuir, fazer modificações privadas e incluir o JAR oficial intacto em modpacks gratuitos com créditos e link oficial. O [anexo de recursos criativos](ASSETS_LICENSE.md) detalha o uso de arte, capturas e vídeos. A republicação avulsa, a venda e a distribuição de versões modificadas exigem autorização, ressalvadas as permissões independentes aplicáveis.
 
-[Créditos](CREDITS.md) · [Componentes de terceiros](THIRD_PARTY.md) · [Histórico](CHANGELOG.md)
+[Créditos](CREDITS.md) · [Componentes de terceiros](THIRD_PARTY.md)
 
 **PROJETO NÃO OFICIAL DE MINECRAFT. NÃO APROVADO PELA MOJANG OU MICROSOFT NEM ASSOCIADO A ELAS.** Consulte a [EULA](https://www.minecraft.net/eula) e as [diretrizes de uso](https://www.minecraft.net/usage-guidelines).
