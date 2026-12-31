@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:cave_spider",
+  "mode": "D",
+  "seat_limit": 1,
+  "requires_validation": true,
+  "seat_plan": "0 / 1? parede",
+  "care_plan": "Alimentação de artrópode, convívio em caverns",
+  "role_plan": "Veneno restrito, escalada natural",
+  "creation_plan": "B"
+}

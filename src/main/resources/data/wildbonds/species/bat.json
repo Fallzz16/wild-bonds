@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:bat",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Frutas/itens simples aprovados, abrigo escuro",
+  "role_plan": "Alerta de ameaças próximas, sem localizar minérios através de paredes",
+  "creation_plan": "B, ambiente escuro"
+}

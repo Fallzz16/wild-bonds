@@ -1,0 +1,11 @@
+gradle.projectsEvaluated {
+    def p=gradle.rootProject
+    p.sourceSets.bench.java.setSrcDirs([p.file('scripts/frogcheck/java')])
+    p.sourceSets.bench.compileClasspath += p.sourceSets.client.output
+    p.tasks.named('runBenchmark').configure {
+        systemProperty 'wb.frog.heavy', p.findProperty('wbHeavy') ?: 'false'
+        doFirst {
+            setArgs(getArgs().collect{it=='1920'?'640':it=='1080'?'480':it})
+        }
+    }
+}

@@ -1,0 +1,14 @@
+gradle.projectsEvaluated {
+    def p=gradle.rootProject
+    p.sourceSets.bench.java.setSrcDirs([p.file('scripts/chickencheck/java')])
+    p.sourceSets.bench.compileClasspath += p.sourceSets.client.output
+    p.tasks.named('runBenchmark').configure {
+        systemProperty 'wb.chicken.adults',p.findProperty('chickenAdults') ?: 'false'
+        systemProperty 'wb.chicken.aerial',p.findProperty('chickenAerial') ?: 'false'
+        systemProperty 'wb.chicken.orbit',p.findProperty('chickenOrbit') ?: 'false'
+        systemProperty 'wb.chicken.profile',p.findProperty('chickenProfile') ?: 'false'
+        doFirst {
+            setArgs(getArgs().collect{it=='1920'?'640':it=='1080'?'480':it})
+        }
+    }
+}

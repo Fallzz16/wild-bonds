@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:creeper",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Materiais explosivos em aproximação hesitante",
+  "role_plan": "Detonação fatal controlada, sem blocos/players",
+  "creation_plan": "I: criação por processo raro, sem farm infinita"
+}

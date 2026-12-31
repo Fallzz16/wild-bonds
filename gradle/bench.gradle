@@ -1,0 +1,127 @@
+// O laboratório tem mod e classpath próprios. Nunca entra na distribuição.
+def target = providers.gradleProperty("wbBench").orElse("mod").get()
+if (!(target in ["base", "mod"])) throw new GradleException("wbBench deve ser base ou mod")
+def regression = providers.gradleProperty("wbRegression").orElse("false").get() == "true"
+def quick = providers.gradleProperty("wbQuick").orElse("false").get() == "true"
+def runId = providers.gradleProperty("wbRun").orElse("local").get()
+if (!(runId ==~ /[A-Za-z0-9_-]{1,32}/)) throw new GradleException("wbRun inválido")
+def demo = providers.gradleProperty("wbDemo").orElse("off").get()
+def suite = providers.gradleProperty("wbSuite").orElse("").get()
+if (!(demo in ["off","create","resume"]) || (demo!="off" && target!="mod")) throw new GradleException("Demonstração inválida")
+if (suite && !(suite ==~ /[A-Za-z0-9_-]{1,32}/)) throw new GradleException("Suíte inválida")
+def destination = demo!="off" ? "run-lab/${runId}/demo" : "run-lab/${runId}/${target}"
+def game = sourceSets.client.runtimeClasspath
+def withoutWB = game - sourceSets.main.output - sourceSets.client.output
+
+sourceSets {
+    bench {
+        compileClasspath += sourceSets.client.compileClasspath + sourceSets.main.output
+        runtimeClasspath += target == "base" ? withoutWB : game
+    }
+}
+loom {
+    mods {
+        wildbonds_lab { sourceSet sourceSets.bench }
+    }
+    runs {
+        snapshot {
+            inherit server
+            source sourceSets.bench
+            runDir "run-lab/${runId}/snapshot"
+            property 'wb.lab.snapshot', 'true'
+            if (suite) programArgs '--universe', "cases/${suite}"
+            property 'wildbonds.export', 'true'
+            vmArg '-Xmx2G'
+        }
+        benchmark {
+            inherit client
+            source sourceSets.bench
+            runDir destination
+            property 'wb.lab.target', target
+            property 'wb.lab.demo', demo
+            property 'wb.lab.quick', quick.toString()
+            property 'wb.lab.regression', regression.toString()
+            property 'wildbonds.export', 'true'
+            vmArg '-Xmx4G'
+            if (!quick && demo=='off') vmArg '-XX:StartFlightRecording=filename=wb.jfr,dumponexit=true,settings=default,maxsize=96m'
+            programArgs '--username', 'WBLab', '--quickPlaySingleplayer', 'WB-A01', '--width', '1920', '--height', '1080'
+        }
+    }
+}
+tasks.named('runSnapshot').configure {
+    doFirst {
+        def dir = file("run-lab/${runId}/snapshot")
+        dir.mkdirs()
+        if (suite) {
+            def props = new Properties()
+            new File(dir, "server.properties").withInputStream { props.load(it) }
+            if (props.getProperty('server-ip')!='127.0.0.1' || props.getProperty('server-port')!='0' ||
+                props.getProperty('level-name')!='WB-A01' || props.getProperty('level-seed')!='26012101')
+                throw new GradleException("Servidor do laboratório inválido")
+            if (new File(dir,"cases/${suite}").exists()) throw new GradleException("Suíte existente")
+            return
+        }
+        if (new File(dir, "WB-A01/level.dat").exists()) throw new GradleException("Snapshot existente. Use outro wbRun.")
+        new File(dir, 'server.properties').text = """server-ip=127.0.0.1
+server-port=0
+level-name=WB-A01
+level-seed=26012101
+level-type=minecraft:flat
+generator-settings={"biome":"minecraft:plains","layers":[{"height":1,"block":"minecraft:bedrock"},{"height":2,"block":"minecraft:dirt"},{"height":1,"block":"minecraft:grass_block"}]}
+generate-structures=false
+spawn-protection=0
+view-distance=12
+simulation-distance=8
+motd=Wild Bonds - Laboratorio isolado
+difficulty=normal
+max-players=1
+"""
+    }
+}
+tasks.named('runBenchmark').configure {
+    doFirst {
+        def seed = file("run-lab/${runId}/snapshot/WB-A01")
+        if (!new File(seed, 'level.dat').exists()) throw new GradleException("Execute runSnapshot antes")
+        def dir = file(destination)
+        if (demo=='resume') {
+            if (!new File(dir,'demo-identity.txt').isFile() || !new File(dir,'saves/WB-A01/level.dat').isFile())
+                throw new GradleException("Mundo de demonstração ausente")
+            return
+        }
+        if (demo=='create') {
+            def cfg = new File(dir,'config/wildbonds-bonds.json')
+            if (cfg.exists()) throw new GradleException("Escolha um diretório de demonstração inédito")
+            cfg.parentFile.mkdirs()
+            def json = new groovy.json.JsonSlurper().parse(file("src/main/resources/wildbonds/bonds.json"))
+            json.species.cow.active_ticks=120
+            json.species.cow.gifts=2
+            json.species.cow.cooldown=40
+            cfg.setText(groovy.json.JsonOutput.toJson(json),"UTF-8")
+        }
+        if (new File(dir, 'saves/WB-A01/level.dat').exists()) throw new GradleException("Destino já utilizado.")
+        copy { from seed; into new File(dir, 'saves/WB-A01'); exclude 'session.lock' }
+        new File(dir, 'options.txt').text = """version:3955
+lang:pt_br
+onboardAccessibility:false
+pauseOnLostFocus:false
+enableVsync:false
+maxFps:260
+renderDistance:12
+simulationDistance:8
+guiScale:3
+fullscreen:false
+tutorialStep:none
+soundCategory_master:0.0
+soundCategory_music:0.0
+"""
+    }
+}
+
+// Geometria isolada do protótipo. Sem janela, login, geração de mundo ou aceitação de EULA.
+tasks.register('wallPreview',JavaExec) {
+    group = 'wild bonds'
+    description = 'Referencial de parede em planos sintéticos, sem abrir o jogo'
+    dependsOn tasks.named('benchClasses')
+    classpath = sourceSets.bench.output + sourceSets.bench.compileClasspath.filter { it.name.startsWith('joml-') }
+    mainClass = 'dev.wildbonds.lab.wall.WallPreview'
+}

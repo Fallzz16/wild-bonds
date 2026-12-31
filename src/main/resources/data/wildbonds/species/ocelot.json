@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:ocelot",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Peixe e confiança Vanilla expandida",
+  "role_plan": "Caça e furtividade",
+  "creation_plan": "Vn"
+}

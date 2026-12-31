@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:pillager",
+  "mode": "A",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Desarmar/pacificar, pacto por suprimentos",
+  "role_plan": "Besta, defesa",
+  "creation_plan": "B/I: criação/recrutamento coerente sem raids infinitas"
+}

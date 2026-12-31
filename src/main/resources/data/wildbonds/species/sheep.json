@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:sheep",
+  "mode": "D",
+  "seat_limit": 1,
+  "requires_validation": true,
+  "seat_plan": "1? terrestre",
+  "care_plan": "Trigo",
+  "role_plan": "Lã e carga leve quando anatomia validada",
+  "creation_plan": "Vn"
+}

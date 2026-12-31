@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:drowned",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Peixe/material compatível, água",
+  "role_plan": "Defesa aquática e tridente se equipado",
+  "creation_plan": "I: conversão de zumbi, manter vínculo"
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:ghast",
+  "mode": "D",
+  "seat_limit": 4,
+  "requires_validation": true,
+  "seat_plan": "4? aérea",
+  "care_plan": "Materiais do Nether, lágrimas/itens de manutenção, pacificar",
+  "role_plan": "Transporte pesado aéreo, projétil sem griefing",
+  "creation_plan": "B/I: criação cara ligada ao Nether, definir no perfil"
+}

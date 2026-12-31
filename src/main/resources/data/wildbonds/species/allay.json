@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:allay",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Ametista, devolver itens, conviver com música",
+  "role_plan": "Coleta por tipo de item, devolver ao dono",
+  "creation_plan": "Vn: duplicação Vanilla com limites de posse"
+}

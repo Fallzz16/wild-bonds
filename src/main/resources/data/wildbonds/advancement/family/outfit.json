@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "wildbonds:horse_armor_tide"
+    },
+    "title": "Pronto para a jornada",
+    "description": "Vista um companheiro com uma armadura.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "wildbonds:family/bond"
+}

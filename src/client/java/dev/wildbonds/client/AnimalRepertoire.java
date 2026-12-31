@@ -1,0 +1,170 @@
+package dev.wildbonds.client;
+
+import java.util.IdentityHashMap;
+import java.util.Map;
+import net.minecraft.entity.EntityType;
+import static dev.wildbonds.client.Gesture.*;
+
+/**
+ * Para cada anatomia, a primeira fila reage à chegada, ao alimento, à correria e à água.
+ * A segunda explora o ambiente. A terceira também pode acontecer em repouso profundo.
+ * O ritmo e o alcance variam com o peso e as proporções de cada espécie.
+ */
+enum AnimalRepertoire {
+    COW(EntityType.COW,1.10f,1f,
+        SALUTE, NUDGE, FREEZE, SHAKE,
+        GRAZE, CHEW, HOOF_CIRCLE, FLANK_CHECK,
+        RUMINATION, MIDGE, CHIN_ROLL, FORE_STRETCH),
+    MOOSHROOM(EntityType.MOOSHROOM,1.17f,.95f,
+        CURIOUS, NUDGE, BACK_CHECK, DEW,
+        GRAZE, CHEW, CAP_BALANCE, PAW_GROUND,
+        RUMINATION, SPORE, MIDGE, NESTLE),
+    PANDA(EntityType.PANDA,1.18f,1f,
+        BOW, ASK, RECOIL, SHIVER,
+        RUB_FACE, BAMBOO, SNEEZE, REACH,
+        PAW_COVER, YAWN, DREAM_PADDLE, NESTLE),
+    POLAR_BEAR(EntityType.POLAR_BEAR,1.28f,1.05f,
+        AIR_SCENT, FISH, FREEZE, SHAKE,
+        PAW_GROUND, BACK_CHECK, BEAR_SWIPE, SNOW_NOSE,
+        PAW_COVER, YAWN, FLANK_CHECK, CHIN_ROLL),
+    SHEEP(EntityType.SHEEP,.96f,.96f,
+        CURIOUS, NUDGE, RECOIL, FLEECE,
+        GRAZE, CHEW, HOOF_CIRCLE, FLY,
+        RUMINATION, MIDGE, NESTLE, DREAM_PADDLE),
+    GOAT(EntityType.GOAT,.85f,.96f,
+        SALUTE, BROW, SIDESTEP, SHAKE,
+        GRAZE, HEADBUTT, CHIN_SCRATCH, PAW_GROUND,
+        RUMINATION, MIDGE, CHIN_ROLL, FLY),
+    PIG(EntityType.PIG,.84f,1f,
+        CURIOUS, ASK, FREEZE, SHIVER,
+        ROOT, TRUFFLE, SNEEZE, FLANK_CHECK,
+        SNORE, MIDGE, DREAM_PADDLE, SNOW_NOSE),
+    HOGLIN(EntityType.HOGLIN,1.15f,.86f,
+        TUSKS, ROOT, BRISTLE, SHAKE,
+        TRUFFLE, CHARGE, PAW_GROUND, BACK_CHECK,
+        SNORE, EAR_FOLD, NESTLE, MIDGE),
+    RAVAGER(EntityType.RAVAGER,1.32f,.84f,
+        HORN_SALUTE, CHOMP, BRACE, DEW,
+        CHARGE, TUSKS, GRIND, STAMP,
+        JAW_REST, SNORE, HORN_SCRAPE, RUMINATION),
+    SNIFFER(EntityType.SNIFFER,1.33f,.84f,
+        SCENT_WIND, SCENT_TRACE, EARS_UP, DEW,
+        SIFT, SCENT_FAN, SNEEZE, MOSS_ROCK,
+        NOSE_CURL, EAR_FOLD, BEAK_DREAM, SNORE),
+    HORSE(EntityType.HORSE,1.05f,1f,
+        WHINNY, NUDGE, EARS_UP, SHAKE,
+        PAW_GROUND, GRAZE, MANE_TOSS, FLY_TAIL,
+        RUMINATION, EAR_FOLD, TAIL_CURL, CHIN_ROLL),
+    DONKEY(EntityType.DONKEY,1.08f,.91f,
+        BRAY, NUDGE, RADAR, DEW,
+        GRAZE, STAMP, BRUSH_MANE, FLANK_CHECK,
+        RUMINATION, EAR_FOLD, TAIL_CURL, NESTLE),
+    MULE(EntityType.MULE,1.11f,.95f,
+        BOW, CHEW, RADAR, SHAKE,
+        HOOF_CIRCLE, BRAY, PACK_CHECK, FLY_TAIL,
+        MIDGE, EAR_FOLD, CHIN_ROLL, NESTLE),
+    SKELETON_HORSE(EntityType.SKELETON_HORSE,1.22f,.86f,
+        GHOST_SCAN, NUDGE, FREEZE, RATTLE,
+        MANE_TOSS, SKULL_ARC, PAW_GROUND, BACK_CHECK,
+        EAR_FOLD, TAIL_CURL, CHIN_ROLL, DREAM_PADDLE),
+    ZOMBIE_HORSE(EntityType.ZOMBIE_HORSE,1.19f,.92f,
+        SKULL_ARC, ROOT, RECOIL, SHIVER,
+        GHOST_SCAN, STAGGER, FLY_TAIL, BRUSH_MANE,
+        SNORE, EAR_FOLD, DREAM_PADDLE, NESTLE),
+    LLAMA(EntityType.LLAMA,1.05f,.84f,
+        SKY_SNIFF, CHEW, FREEZE, SHAKE,
+        SPIT_FEINT, GRAZE, PACK_CHECK, STAMP,
+        RUMINATION, MIDGE, CHIN_ROLL, YAWN),
+    TRADER_LLAMA(EntityType.TRADER_LLAMA,1.11f,.83f,
+        CURIOUS, NUDGE, SIDESTEP, DEW,
+        SPIT_FEINT, SKY_SNIFF, PACK_CHECK, HOOF_CIRCLE,
+        RUMINATION, MIDGE, CHIN_ROLL, NESTLE),
+    CAMEL(EntityType.CAMEL,1.26f,.89f,
+        SKY_SNIFF, CHEW, RADAR, DEW,
+        SPIT_FEINT, KNEE_DIP, FLY_TAIL, PACK_CHECK,
+        RUMINATION, EAR_FOLD, TAIL_CURL, YAWN),
+    WOLF(EntityType.WOLF,.93f,1f,
+        WAG, ASK, FREEZE, SHAKE,
+        PLAY_BOW, HOWL, TRACK, SCRATCH,
+        PAW_COVER, YAWN, DREAM_PADDLE, TAIL_CURL),
+    CAT(EntityType.CAT,.84f,1f,
+        CAT_HELLO, NUDGE, STALK, SHIVER,
+        WASH, TRACK, KNEAD, POUNCE,
+        PAW_COVER, YAWN, TAIL_CURL, CAT_DREAM),
+    PARROT(EntityType.PARROT,.78f,.92f,
+        BIRD_BOW, PECK, CREST, RUFFLE,
+        FLAP, PREEN, BIRD_DANCE, HOP,
+        WING_COVER, BEAK_TUCK, TOE_CURL, FAN),
+    IRON_GOLEM(EntityType.IRON_GOLEM,1.37f,1f,
+        WAVE, OFFER, SENTINEL, DUST,
+        WRISTS, GUARD, KNUCKLES, SHOULDER,
+        HAND_REST, HEAD_BOW, RUST, ARM_FOLD),
+    ZOMBIE(EntityType.ZOMBIE,1.08f,1f,
+        Z_REACH, Z_HUNGER, Z_JOLT, Z_RAIN,
+        Z_LURCH, Z_GRAB, Z_ARM, Z_SLUMP,
+        Z_NAP, Z_TWITCH, Z_CHIN, Z_DREAM),
+    STRIDER(EntityType.STRIDER,.95f,1f,
+        BRISTLE_UP, STRIDE_BEG, STRIDE_LOOK, STEAM,
+        TAP, STILT_LEAN, WARM, STRIDE_DANCE,
+        BRISTLE_FOLD, STRIDE_NAP, TOE_DANCE, COLD),
+    TURTLE(EntityType.TURTLE,1.26f,1f,
+        PERISCOPE, SEA_BITE, RETRACT, FLIP_DRY,
+        SAND_SCOOP, STARGAZE, PADDLE, SHELL_ROCK,
+        FLIPPER_FOLD, SEA_DREAM, SHELL_PEEK, CHIN_ROLL),
+    DOLPHIN(EntityType.DOLPHIN,.94f,1f,
+        DOLPHIN_BOW, FISH_CATCH, ECHO, TAIL_BEAT,
+        BANK, SCULL, SURFACE, CORKSCREW,
+        GLIDE, FIN_FOLD, SLOW_DIVE, BUBBLES),
+    SPIDER(EntityType.SPIDER,.95f,1f,
+        ANTENNA, SPY, WEB_GUARD, VIBRATE,
+        LEG_WAVE, PROBE, COIL, THREAD,
+        EIGHT_FOLD, WEB_DREAM, ABDOMEN, CURL);
+
+    private static final Map<EntityType<?>,AnimalRepertoire> TYPES=new IdentityHashMap<>();
+    static {
+        for (var book:values()) TYPES.put(book.type,book);
+    }
+
+    final EntityType<?> type;
+    final float duration,amplitude;
+    final Gesture[] clips;
+
+    AnimalRepertoire(EntityType<?> type,float duration,float amplitude,
+            Gesture greet,Gesture treat,Gesture alert,Gesture dry,
+            Gesture a,Gesture b,Gesture c,Gesture d,Gesture e,Gesture f,Gesture g,Gesture h) {
+        this.type=type;
+        this.duration=duration;
+        this.amplitude=amplitude;
+        clips=new Gesture[]{greet,treat,alert,dry,a,b,c,d,e,f,g,h};
+    }
+
+    static AnimalRepertoire of(EntityType<?> type) { return TYPES.get(type); }
+}
+
+enum Gesture {
+    SALUTE, NUDGE, FREEZE, SHAKE, GRAZE, CHEW, HOOF_CIRCLE,
+    FLANK_CHECK, RUMINATION, MIDGE, CHIN_ROLL, FORE_STRETCH, CURIOUS, BACK_CHECK,
+    DEW, CAP_BALANCE, PAW_GROUND, SPORE, NESTLE, BOW, ASK,
+    RECOIL, SHIVER, RUB_FACE, BAMBOO, SNEEZE, REACH, PAW_COVER,
+    YAWN, DREAM_PADDLE, AIR_SCENT, FISH, BEAR_SWIPE, SNOW_NOSE, FLEECE,
+    FLY, BROW, SIDESTEP, HEADBUTT, CHIN_SCRATCH, ROOT, TRUFFLE,
+    SNORE, TUSKS, BRISTLE, CHARGE, EAR_FOLD, HORN_SALUTE, CHOMP,
+    BRACE, GRIND, STAMP, JAW_REST, HORN_SCRAPE, SCENT_WIND, SCENT_TRACE,
+    EARS_UP, SIFT, SCENT_FAN, MOSS_ROCK, NOSE_CURL, BEAK_DREAM, WHINNY,
+    MANE_TOSS, FLY_TAIL, TAIL_CURL, BRAY, RADAR, BRUSH_MANE, PACK_CHECK,
+    GHOST_SCAN, RATTLE, SKULL_ARC, STAGGER, SKY_SNIFF, SPIT_FEINT, KNEE_DIP,
+    WAG, PLAY_BOW, HOWL, TRACK, SCRATCH, CAT_HELLO, STALK,
+    WASH, KNEAD, POUNCE, CAT_DREAM, BIRD_BOW, PECK, CREST,
+    RUFFLE, FLAP, PREEN, BIRD_DANCE, HOP, WING_COVER, BEAK_TUCK,
+    TOE_CURL, FAN, WAVE, OFFER, SENTINEL, DUST, WRISTS,
+    GUARD, KNUCKLES, SHOULDER, HAND_REST, HEAD_BOW, RUST, ARM_FOLD,
+    Z_REACH, Z_HUNGER, Z_JOLT, Z_RAIN, Z_LURCH, Z_GRAB, Z_ARM,
+    Z_SLUMP, Z_NAP, Z_TWITCH, Z_CHIN, Z_DREAM, BRISTLE_UP, STRIDE_BEG,
+    STRIDE_LOOK, STEAM, TAP, STILT_LEAN, WARM, STRIDE_DANCE, BRISTLE_FOLD,
+    STRIDE_NAP, TOE_DANCE, COLD, PERISCOPE, SEA_BITE, RETRACT, FLIP_DRY,
+    SAND_SCOOP, STARGAZE, PADDLE, SHELL_ROCK, FLIPPER_FOLD, SEA_DREAM, SHELL_PEEK,
+    DOLPHIN_BOW, FISH_CATCH, ECHO, TAIL_BEAT, BANK, SCULL, SURFACE,
+    CORKSCREW, GLIDE, FIN_FOLD, SLOW_DIVE, BUBBLES, ANTENNA, SPY,
+    WEB_GUARD, VIBRATE, LEG_WAVE, PROBE, COIL, THREAD, EIGHT_FOLD,
+    WEB_DREAM, ABDOMEN, CURL
+}

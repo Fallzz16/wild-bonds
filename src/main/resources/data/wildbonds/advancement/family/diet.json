@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "wildbonds:mineral_lick"
+    },
+    "title": "Mesa completa",
+    "description": "Combine fibra, água, petisco favorito e minerais.",
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "wildbonds:family/snack"
+}

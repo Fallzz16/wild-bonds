@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:tadpole",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Água e alimento adequado de sapo",
+  "role_plan": "Cresce em sapo, migrar identidade e vínculo",
+  "creation_plan": "N: gerado por sapos"
+}

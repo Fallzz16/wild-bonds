@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:piglin_brute",
+  "mode": "A",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Pacto extremamente difícil, ouro e convivência",
+  "role_plan": "Defesa pesada, sem ataque a players",
+  "creation_plan": "B: perfil de variante compatível ou recrutamento I limitado"
+}

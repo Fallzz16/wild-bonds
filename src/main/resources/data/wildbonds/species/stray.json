@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:stray",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Ossos, neve, manutenção",
+  "role_plan": "Flechas com lentidão filtradas",
+  "creation_plan": "I: transformação Vanilla de esqueleto"
+}

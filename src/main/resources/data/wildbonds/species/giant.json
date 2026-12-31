@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:giant",
+  "mode": "D*",
+  "seat_limit": 2,
+  "requires_validation": true,
+  "seat_plan": "1–2? terrestre",
+  "care_plan": "Ritual/convivência especial quando já invocado",
+  "role_plan": "Transporte grande, controle específico; classe sem IA normal completa exige adaptador",
+  "creation_plan": "I: somente se entidade existir, não adicionar spawn Survival"
+}

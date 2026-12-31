@@ -1,0 +1,12 @@
+gradle.projectsEvaluated {
+    def p=gradle.rootProject
+    p.sourceSets.bench.java.setSrcDirs([p.file('scripts/beecheck/java')])
+    p.sourceSets.bench.compileClasspath += p.sourceSets.client.output
+    p.tasks.named('runBenchmark').configure {
+        systemProperty 'wb.bee.adults',p.findProperty('beeAdults') ?: 'false'
+        systemProperty 'wb.bee.aerial',p.findProperty('beeAerial') ?: 'false'
+        doFirst {
+            setArgs(getArgs().collect{it=='1920'?'640':it=='1080'?'480':it})
+        }
+    }
+}

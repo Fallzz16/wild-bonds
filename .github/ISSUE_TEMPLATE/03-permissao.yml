@@ -1,0 +1,20 @@
+name: Solicitar permissão de uso
+description: Consultar a manutenção sobre um uso além das permissões da licença
+title: "[Permissão] "
+labels: ["question"]
+body:
+  - type: markdown
+    attributes:
+      value: "Esta solicitação é pública e não equivale a uma autorização. Não inclua contatos pessoais, documentos ou contratos."
+  - type: textarea
+    id: material
+    attributes:
+      label: Qual material, versão ou arquivo deseja usar?
+    validations:
+      required: true
+  - type: textarea
+    id: terms
+    attributes:
+      label: Finalidade, forma de distribuição, prazo, eventual monetização e crédito
+    validations:
+      required: true

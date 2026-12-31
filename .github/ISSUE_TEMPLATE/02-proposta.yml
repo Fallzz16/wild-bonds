@@ -1,0 +1,41 @@
+name: Propor uma contribuição
+description: Planejar uma melhoria com a equipe antes de abrir um pull request
+title: "[Proposta] "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Área principal
+      options:
+        - Novos híbridos
+        - Genética e mutações
+        - Modelagem e texturização
+        - Animações e IK
+        - Habilidades e combate
+        - Produção animal
+        - Correção de bugs
+        - Otimização
+        - Tradução e documentação
+        - Sugestões da comunidade
+    validations:
+      required: true
+  - type: textarea
+    id: intent
+    attributes:
+      label: O que você quer mudar e por quê?
+      description: Para um híbrido, informe os pais, o porte e a ideia de comportamento.
+    validations:
+      required: true
+  - type: textarea
+    id: criteria
+    attributes:
+      label: Como saberemos se deu certo?
+      description: Pense em um cenário concreto dentro do jogo.
+    validations:
+      required: true
+  - type: textarea
+    id: help
+    attributes:
+      label: Participação e referências
+      description: Diga se pretende implementar e cite a origem de materiais ou referências.

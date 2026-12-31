@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:cod",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Alimento de peixe, água",
+  "role_plan": "Companheiro de cardume",
+  "creation_plan": "B"
+}

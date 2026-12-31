@@ -1,0 +1,51 @@
+id;nome;base;par;gestacao;incubacao;crescimento;pelo;marca;detalhe;padrao;aparencia
+brasino;Brasino;horse;strider;4;6;8;b45436;482a32;eda85c;streak;crina em fitas cor de cobre e franjas no queixo
+alazul;Alazul;horse;iron_golem;4;6;8;9caeba;37424f;c7aa6a;dapple;testa de aço azulado e pescoço de placas articuladas
+trovao;Trovão;horse;ravager;4;6;9;57483e;252128;cfaf7a;saddle;chifres de búfalo e peito de cavalo de tração
+fogueira;Fogueira;polar_bear;strider;4;6;8;c66746;572c32;ffc175;ember;barbas de cinza e gola de pelo avermelhado
+geleira;Geleira;polar_bear;iron_golem;4;6;8;c0d2d5;466074;cca664;winter;ombreiras facetadas e garras de aço azul
+caramelo;Caramelo;panda;camel;3;5;7;da9c5b;603e32;e9cc95;dunes;orelhas de concha e corcova aveludada
+pimenta;Pimenta;panda;strider;4;6;8;b54231;3b232b;ffb263;ember;tufo de pimenta e bigodes cor de palha
+guarda;Guarda;panda;iron_golem;4;6;8;d3d6c6;394744;b09459;bib;viseira quadrada e punhos de ferro com trepadeiras
+barrigudo;Barrigudo;panda;hoglin;4;6;8;965542;372e38;e9bb8c;saddle;presas de leite e costeletas de javali
+paquinha;Paquinha;pig;camel;3;5;7;d89a6c;7b4639;ffdab1;dapple;corcova pequena e orelhas de abano
+faisca;Faísca;goat;strider;4;6;8;993d33;332639;eca947;ember;chifres de brasa e barba de fios claros
+bigorna;Bigorna;goat;iron_golem;4;6;8;8e9692;344550;d4b164;bib;chifres de aço chanfrado e peitoral de rebites
+javrina;Javrina;goat;hoglin;4;6;8;8a563e;432c29;ecbb78;streak;chifres curvos e presas em meia-lua
+torresminho;Torresminho;pig;strider;4;6;8;e47668;713131;ffbd66;ember;cerdas eriçadas e bochechas com pintas douradas
+cofrinho;Cofrinho;pig;iron_golem;4;6;8;b3aba0;424655;e4b36a;dapple;focinho de bronze e lombo de cofre
+ferrugem;Ferrugem;cow;strider;4;6;8;a64c30;502a30;ffc890;streak;franja ruiva e cauda em pincel
+sino;Sino;cow;iron_golem;4;6;8;9cafa9;3d5153;dba957;pied;chifres de ferro e sineta dourada no peito
+zangao;Zangão;cow;hoglin;4;6;8;6b3932;32232a;e1b770;saddle;testa de touro e presas largas sob o focinho
+alpaca;Alpaca;sheep;camel;3;5;7;edcf9e;814e3e;bd8d62;fleece;pescoço de lã e duas pequenas almofadas no dorso
+tasco;Tasco;sheep;hoglin;4;6;8;9b7258;512f2e;edc888;fleece;caracóis de lã e presas saindo das bochechas
+suspiro;Suspiro;mooshroom;sheep;3;5;7;efc7bd;ae3840;f7e4c9;fleece;cachos rosados com cogumelos de creme
+tamara;Tâmara;mooshroom;camel;3;5;7;b96137;863535;f1cf8c;dunes;corcova com leque de cogumelos ocres
+braseiro;Braseiro;mooshroom;strider;4;6;8;7d322b;3a2027;ffaf45;ember;cogumelos de borda âmbar e cerdas escuras
+zinabre;Zinabre;mooshroom;iron_golem;4;6;8;73a297;2c4a4d;d99155;pied;chapéus de cobre e ombreiras com pátina
+porcini;Porcini;mooshroom;hoglin;4;6;8;934b32;563435;e7b978;spots;crista de boletos castanhos e presas recurvadas
+trufinha;Trufinha;spider;pig;3;5;7;e59c91;5b3944;fae3ca;dapple;oito meias curtas e um rabinho em espiral
+caravana;Caravana;spider;camel;3;5;7;c69653;634032;f4d49c;dunes;patas de areia e abdome de duas corcovas
+orquidea;Orquídea;spider;sniffer;3;5;7;778442;394930;ff9fba;garden;pétalas largas e antenas que imitam brotos
+pavio;Pavio;spider;strider;4;6;8;ac4434;38202c;ffa940;ember;patas aneladas e abdome com cerdas em leque
+tenaz;Tenaz;spider;ravager;4;6;9;525463;252632;d0b17a;scutes;pinças em foice e joelheiras de casco
+mangue;Mangue;ravager;pig;4;6;9;875753;432d31;e6ac92;spots;orelhas tombadas e focinho largo de porco selvagem
+monte;Monte;ravager;camel;4;6;9;af754c;57382e;d7bd92;dunes;dupla corcova e chifres em arco baixo
+basalto;Basalto;ravager;strider;4;6;9;62383f;261f2e;ee8b47;ember;crista de basalto com fendas cor de laranja
+urucum;Urucum;sniffer;strider;4;6;8;935136;5c2934;ffb355;ember;vagens de urucum e franjas sob o nariz
+jardineiro;Jardineiro;sniffer;iron_golem;4;6;8;779587;34484a;f5d689;garden;jardineiras de metal com flores e trepadeiras
+estopa;Estopa;sheep;strider;4;6;8;c45d47;552635;f5b457;ember;lã de cobre e franjas de estopa
+cota;Cota;sheep;iron_golem;4;6;8;bec8bf;405060;cda653;mail;lã cinza sob uma pequena cota de escamas
+tronco;Tronco;sniffer;ravager;4;6;9;73503e;40422e;e6b676;garden;chifres de galhos e cabeçorra com musgo
+capucho;Capucho;turtle;sheep;3;5;7;cac596;506955;fff0ca;fleece;capuz de lã e placas de casco entre cachos
+oasis;Oásis;turtle;camel;3;5;7;c6a06b;655544;78c5b6;dunes;duas dunas de escamas e nadadeiras largas
+canteiro;Canteiro;turtle;mooshroom;3;5;7;879855;3e5640;cc493d;garden;horta de cogumelos ao redor do casco
+caldeira;Caldeira;turtle;strider;4;6;8;ab4633;342935;ffb24a;ember;casco de escória e bordas de âmbar
+escudo;Escudo;turtle;iron_golem;4;6;8;8eacaa;344d58;dfb35a;mail;casco de placas sextavadas e testa de ferro
+ariete;Aríete;turtle;hoglin;4;6;8;855044;412f36;e7c494;scutes;presas curvas e quilha de espinhos
+maloca;Maloca;dolphin;cow;4;6;8;eee6d6;343040;d5a36e;pied;manchas de orca e chifres curtos
+anemona;Anêmona;dolphin;mooshroom;4;6;8;cc6d69;753745;f9de99;spots;barbatanas em leque e cogumelos de coral
+duna;Duna;dolphin;camel;4;6;8;cc9866;80553f;ffe1a8;dunes;dupla barbatana dorsal e focinho comprido
+rebite;Rebite;dolphin;iron_golem;4;6;8;7497a3;2d4654;deb967;mail;bico de aço e nadadeiras segmentadas
+morsa;Morsa;dolphin;hoglin;4;6;8;8e6960;4a3941;f7e2b3;dapple;bigode de cerdas e duas presas compridas
+quilha;Quilha;dolphin;ravager;4;6;9;3f536a;1e2938;96bbb9;saddle;testa de tubarão-martelo e cauda bifurcada

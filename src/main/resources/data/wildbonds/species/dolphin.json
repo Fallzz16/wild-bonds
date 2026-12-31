@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:dolphin",
+  "mode": "D",
+  "seat_limit": 1,
+  "requires_validation": false,
+  "seat_plan": "1 aquática",
+  "care_plan": "Peixe cru, nadar próximo, brincar com itens em água",
+  "role_plan": "Natação rápida, mergulho e saltos de superfície",
+  "creation_plan": "B"
+}

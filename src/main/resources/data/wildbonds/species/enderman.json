@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:enderman",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Pérola/itens de End, convívio sem provocar comportamento Vanilla",
+  "role_plan": "Teletransporte seguro com dono; não roubar blocos",
+  "creation_plan": "I: processo raro no End"
+}

@@ -1,0 +1,56 @@
+name: Wild Bonds CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: wb-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  agreement:
+    name: Aceite CLA 1.0
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Verificar a declaração no corpo do pull request
+        shell: python
+        run: |
+          import json, os, re, sys
+          with open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8") as f:
+              event = json.load(f)
+          if "pull_request" in event:
+              body = event["pull_request"].get("body") or ""
+              marker = "Li e aceito o CLA 1.0 do Wild Bonds para as minhas contribuições neste pull request. Tenho autorização para enviá-las e declarei suas origens e licenças."
+              if not any(re.fullmatch(r"- \[[xX]\] " + re.escape(marker), line.strip()) for line in body.splitlines()):
+                  sys.exit("Leia CLA.md e marque a declaração completa no modelo do pull request.")
+              print("Declaração presente. A manutenção ainda precisa verificar autores, direitos e origem.")
+
+  verify:
+    name: Java 21 e JAR
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Conferir o Gradle Wrapper 8.12.1
+        run: |
+          echo "2db75c40782f5e8ba1fc278a5574bab070adccb2d21ca5a6e5ed840888448046  gradle/wrapper/gradle-wrapper.jar" | sha256sum --check
+          grep -Fx 'distributionSha256Sum=8d97a97984f6cbd2b85fe4c60a743440a347544bf18818048e611f5288d46c94' gradle/wrapper/gradle-wrapper.properties
+      - uses: actions/setup-java@dded0888837ed1f317902acf8a20df0ad188d165
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Executar JUnit, GameTests e compilar a distribuição
+        run: ./gradlew --no-daemon --console=plain test remapJar
+      - name: Verificar licença, versão e isolamento do laboratório
+        run: python3 .github/check_release.py

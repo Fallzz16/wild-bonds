@@ -1,0 +1,14 @@
+gradle.projectsEvaluated {
+    def p=gradle.rootProject
+    p.sourceSets.bench.java.setSrcDirs([p.file('scripts/groupcheck/java')])
+    p.sourceSets.bench.compileClasspath += p.sourceSets.client.output
+    p.tasks.named('runBenchmark').configure {
+        systemProperty 'wb.start',p.findProperty('wbStart') ?: '0'
+
+
+        systemProperty 'wb.chicken.profile',p.findProperty('chickenProfile') ?: 'false'
+        doFirst {
+            setArgs(getArgs().collect{it=='1920'?'640':it=='1080'?'480':it})
+        }
+    }
+}

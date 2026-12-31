@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:armadillo",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Olhos de aranha, aproximação não ameaçadora",
+  "role_plan": "Escamas, defesa enrolada",
+  "creation_plan": "Vn"
+}

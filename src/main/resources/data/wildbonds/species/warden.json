@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:warden",
+  "mode": "E",
+  "seat_limit": 2,
+  "requires_validation": true,
+  "seat_plan": "1–2? terrestre",
+  "care_plan": "Enfraquecimento e pacificação extremamente difícil; conviver sem perturbar vibrações, materiais raros do Deep Dark",
+  "role_plan": "Detecção e sônico filtrado, força limitada",
+  "creation_plan": "I: processo Sculk raro e caro; não criar Warden livremente"
+}

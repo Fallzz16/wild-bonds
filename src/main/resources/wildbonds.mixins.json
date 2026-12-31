@@ -1,0 +1,29 @@
+{
+  "required": true,
+  "package": "dev.wildbonds.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "LedgerCost", "LedgerTable", "Offspring", "TargetGuard",
+    "AttackGuard",
+    "PilotInput",
+    "FlightTravel", "RiddenMob",
+    "SeatSpace",
+    "SafeExit", "Stirrup",
+    "SpiderGround",
+    "Amphibious",
+    "BoarGuard",
+    "RavagerGuard",
+    "CropGuard",
+    "GoatGuard",
+    "MooshroomBond",
+    "SheepWool",
+    "HuntLoot",
+    "HorseJump",
+    "HorseArmorSlot",
+    "TravelSpeed",
+    "MountTracking"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

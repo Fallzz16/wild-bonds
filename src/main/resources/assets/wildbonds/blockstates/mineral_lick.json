@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "portions=0": {
+      "model": "wildbonds:block/mineral_lick0"
+    },
+    "portions=1": {
+      "model": "wildbonds:block/mineral_lick1"
+    },
+    "portions=2": {
+      "model": "wildbonds:block/mineral_lick2"
+    },
+    "portions=3": {
+      "model": "wildbonds:block/mineral_lick3"
+    }
+  }
+}

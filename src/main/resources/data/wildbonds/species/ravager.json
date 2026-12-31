@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:ravager",
+  "mode": "D",
+  "seat_limit": 2,
+  "requires_validation": false,
+  "seat_plan": "2 terrestre + carga",
+  "care_plan": "Enfraquecer, alimentação reforçada e longa convivência",
+  "role_plan": "Investida e rugido não destrutivos",
+  "creation_plan": "B, intervalo muito alto"
+}

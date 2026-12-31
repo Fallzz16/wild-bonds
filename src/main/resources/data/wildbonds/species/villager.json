@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:villager",
+  "mode": "A",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Trocas, confiança, convivência e reputação",
+  "role_plan": "Trabalho/trades nativos; não substituir aldeia/POI",
+  "creation_plan": "Vn com adesão consentida"
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:glow_squid",
+  "mode": "D",
+  "seat_limit": 1,
+  "requires_validation": true,
+  "seat_plan": "1? aquática",
+  "care_plan": "Alimento aquático, água",
+  "role_plan": "Propulsão e tinta brilhante; sem prometer luz dinâmica real",
+  "creation_plan": "B"
+}

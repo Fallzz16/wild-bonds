@@ -1,0 +1,23 @@
+gradle.projectsEvaluated {
+    def p=gradle.rootProject
+    p.sourceSets.bench.java.setSrcDirs([p.file('scripts/meshcheck/java')])
+    p.tasks.named('compileBenchJava').configure {
+        source p.file("scripts/heritage74/java/EyeCheck.java"), p.file("scripts/heritage74/java/VerifyMesh.java")
+    }
+    p.sourceSets.bench.compileClasspath += p.sourceSets.client.output
+    p.tasks.named('runBenchmark').configure {
+        systemProperty 'wb.auditOnly',p.findProperty('wbAuditOnly') ?: 'false'
+        systemProperty 'wb.relics',p.findProperty('wbRelics') ?: 'false'
+        systemProperty 'wb.stills',p.findProperty('wbStills') ?: 'false'
+        systemProperty 'wb.motion',p.findProperty('wbMotion') ?: 'false'
+        systemProperty 'wb.catalog',p.findProperty('wbCatalog') ?: 'false'
+        systemProperty 'wb.eyes',p.findProperty('wbEyes') ?: 'false'
+        systemProperty 'wb.start',p.findProperty('wbStart') ?: '0'
+
+
+        systemProperty 'wb.mesh.audit','true'
+        doFirst {
+            setArgs(getArgs().collect{it=='1920'?'640':it=='1080'?'480':it})
+        }
+    }
+}

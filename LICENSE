@@ -1,0 +1,102 @@
+Wild Bonds Community License 1.0
+Identificador do projeto: LicenseRef-Wild-Bonds-Community-1.0
+Texto vinculante em português do Brasil
+
+1. Objeto e titulares
+
+Esta licença rege o código, os scripts, a documentação e as versões compiladas
+originais de Wild Bonds, na medida dos direitos de seus respectivos titulares.
+Os recursos criativos também seguem ASSETS_LICENSE.md, parte integrante
+destas condições. Obras de terceiros mantêm as próprias licenças e avisos.
+Consulte THIRD_PARTY.md. O jogo, seu código e seus recursos pertencem aos
+respectivos titulares e ficam fora desta autorização.
+
+Projeto oficial significa Wild Bonds, desenvolvido no repositório original
+publicado por seu responsável ou em sucessor por ele expressamente indicado.
+Mantenedor é a pessoa ou entidade responsável por esse repositório original,
+identificada pela conta proprietária na publicação, ou sucessor autorizado.
+Um fork, espelho ou republicação não se torna oficial por copiar este texto.
+Versão oficial é o JAR disponibilizado pelo mantenedor ou por canal que ele
+identifique para o lançamento. Contribuição é o material enviado de forma
+intencional para integração ao projeto conforme CLA.md.
+
+2. Permissões
+
+Os titulares concedem a cada destinatário uma licença não exclusiva, gratuita,
+mundial, pelo prazo de proteção aplicável, condicionada ao cumprimento destas
+regras. É permitido, em formato digital:
+
+a) obter, instalar, executar e guardar cópias de segurança do mod para uso
+pessoal, em jogo individual ou multijogador, e hospedar o mod em servidores
+de acesso gratuito. Não cobre cobrança pelo acesso ao mod, suas criaturas,
+poderes ou vantagens;
+
+b) ler, estudar, clonar, compilar e modificar a obra para uso próprio e
+testes privados, inclusive em ambiente local de desenvolvimento;
+
+c) criar forks, branches, patches e pull requests para propor melhorias ao
+projeto oficial, compartilhar as alterações necessárias à revisão nesses
+fluxos e executar verificações automatizadas. É permitido expor as alterações
+no fork de colaboração, com os avisos originais e identificação de fork não
+oficial. A distribuição pública de builds do fork exige autorização separada;
+
+d) incluir o JAR oficial, íntegro e sem alterações, em modpacks gratuitos,
+por download da fonte oficial ou como parte do pacote. A página ou manifesto
+do pacote deve identificar Wild Bonds, a versão, o crédito aos autores e um
+link para a fonte oficial. Preserve os avisos e inclua esta licença e seu
+anexo no pacote ou mantenha suas cópias dentro do JAR. Não cobre hospedagem
+do JAR para download avulso. Respeite as regras do canal de distribuição;
+
+e) publicar tutoriais, críticas, capturas, vídeos e transmissões de gameplay
+nas condições do anexo. Pode-se compartilhar livremente o link oficial.
+
+3. Direitos reservados
+
+Salvo as permissões acima, direitos assegurados pela legislação aplicável e
+permissões independentes válidas, é necessária autorização prévia escrita
+dos titulares para redistribuir a obra, integral ou parcialmente, publicar
+versões modificadas, ports, continuações ou derivados que reutilizem material
+protegido, extrair ou reaproveitar recursos em outros projetos, licenciar a
+terceiros, vender ou explorar comercialmente o mod ou seu conteúdo.
+
+Não remova créditos ou avisos de direitos e não se apresente como autor de
+material de terceiros. Não use o nome, logotipo ou identidade do projeto de
+modo que sugira origem oficial, patrocínio ou aprovação inexistente. Pode-se
+usar o nome para referência factual e para os créditos. Ideias, técnicas e
+outros elementos de livre utilização continuam livres nos termos da lei.
+
+4. Plataformas e contribuições
+
+Esta licença não limita permissões concedidas separadamente pelos termos da
+plataforma, inclusive visualização e forks públicos no GitHub. O acesso ao
+código é público quando assim configurado. Há restrições de redistribuição e
+uso comercial. Esta é uma licença de código disponível (source available).
+
+Quem envia contribuições conserva sua autoria. A autorização para o projeto
+incorporar e publicar a contribuição está descrita em CLA.md. O aceite desse
+acordo é condição para integração pelo mantenedor. Jogar não exige o CLA.
+
+5. Vigência e descumprimento
+
+Uma infração suspende as permissões relativas ao uso irregular. Cesse esse
+uso e corrija a infração. Na primeira ocorrência, corrigida integralmente
+em até 30 dias da ciência, essas permissões são restabelecidas automaticamente.
+Em caso de reincidência ou de prazo excedido, a retomada do uso irregular
+depende de autorização escrita. Direitos legais independentes permanecem.
+Novas versões da licença não substituem retroativamente a licença de cópias
+já obtidas. Conserve o texto correspondente à versão usada.
+
+6. Garantias e limites
+
+Wild Bonds é fornecido no estado em que se encontra, sem garantia voluntária
+de compatibilidade, suporte, continuidade ou ausência de erros. Mantenha
+backups. Exclusões de garantia e limitações de responsabilidade só operam
+na medida permitida pela lei. Nada aqui afasta normas obrigatórias, direitos
+morais, direitos do consumidor ou exceções legais aplicáveis.
+
+Para permissões adicionais, contate a manutenção pelo repositório oficial.
+Nenhuma autorização deste projeto amplia direitos sobre Minecraft ou sobre
+obras de terceiros.
+
+PROJETO NÃO OFICIAL DE MINECRAFT. NÃO APROVADO PELA MOJANG OU PELA
+MICROSOFT NEM ASSOCIADO A ELAS.

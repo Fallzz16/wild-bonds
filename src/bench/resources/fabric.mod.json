@@ -1,0 +1,9 @@
+{
+ "schemaVersion": 1, "id": "wildbonds_lab", "version": "0.3.0-alpha.1",
+ "name": "WB • Laboratório isolado",
+ "entrypoints": {
+    "main": ["dev.wildbonds.lab.WorldFixture"],
+    "client": ["dev.wildbonds.lab.Telemetry"]
+ },
+ "depends": {"minecraft":"1.21.1","fabric-api":"*"}
+}

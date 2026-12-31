@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:llama",
+  "mode": "V",
+  "seat_limit": 1,
+  "requires_validation": false,
+  "seat_plan": "1 terrestre",
+  "care_plan": "Tame e alimentação originais",
+  "role_plan": "Caravana, carga e cuspe filtrado",
+  "creation_plan": "Vn"
+}

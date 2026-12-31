@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "portions=0": {
+      "model": "wildbonds:block/incubator0"
+    },
+    "portions=1": {
+      "model": "wildbonds:block/incubator1"
+    },
+    "portions=2": {
+      "model": "wildbonds:block/incubator2"
+    },
+    "portions=3": {
+      "model": "wildbonds:block/incubator3"
+    }
+  }
+}

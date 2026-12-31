@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:elder_guardian",
+  "mode": "E",
+  "seat_limit": 1,
+  "requires_validation": true,
+  "seat_plan": "1? aquática",
+  "care_plan": "Alimentação/materiais marinhos raros, enfraquecer e conviver no monumento",
+  "role_plan": "Raio poderoso, proteção aquática; sem fadiga ofensiva em players",
+  "creation_plan": "I: processo marinho extremo com custo/limite"
+}

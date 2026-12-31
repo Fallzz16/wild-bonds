@@ -1,0 +1,24 @@
+gradle.projectsEvaluated {
+    def p=gradle.rootProject
+    p.sourceSets.bench.java.setSrcDirs([p.file('scripts/apiario75/java')])
+    p.sourceSets.bench.compileClasspath += p.sourceSets.client.output
+    p.tasks.named('runBenchmark').configure {
+        doFirst {
+            def conf=p.file("run-lab/"+p.findProperty('wbRun')+"/mod/config/wildbonds-bonds.json")
+            conf.parentFile.mkdirs()
+            def json=new groovy.json.JsonSlurper().parse(p.file('src/main/resources/wildbonds/bonds.json'))
+            json.limit=192
+            conf.setText(groovy.json.JsonOutput.toJson(json),"UTF-8")
+        }
+    }
+}
+
+gradle.projectsEvaluated {
+    def p=gradle.rootProject
+    p.tasks.named('runBenchmark').configure {
+
+        doFirst {
+           setArgs(getArgs().collect{it=='1920'?'1440':it=='1080'?'810':it})
+        }
+    }
+}

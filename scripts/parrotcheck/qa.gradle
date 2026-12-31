@@ -1,0 +1,13 @@
+gradle.projectsEvaluated {
+    def p=gradle.rootProject
+    p.sourceSets.bench.java.setSrcDirs([p.file('scripts/parrotcheck/java')])
+    p.sourceSets.bench.compileClasspath += p.sourceSets.client.output
+    p.tasks.named('runBenchmark').configure {
+        systemProperty 'wb.parrot.adults',p.findProperty('parrotAdults') ?: 'false'
+        systemProperty 'wb.parrot.aerial',p.findProperty('parrotAerial') ?: 'false'
+        systemProperty 'wb.parrot.orbit',p.findProperty('parrotOrbit') ?: 'false'
+        doFirst {
+            setArgs(getArgs().collect{it=='1920'?'640':it=='1080'?'480':it})
+        }
+    }
+}

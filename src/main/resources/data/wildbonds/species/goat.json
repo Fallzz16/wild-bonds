@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:goat",
+  "mode": "D",
+  "seat_limit": 1,
+  "requires_validation": true,
+  "seat_plan": "1? terrestre",
+  "care_plan": "Trigo, aproximação cautelosa",
+  "role_plan": "Salto de montanha, investida filtrada",
+  "creation_plan": "Vn"
+}

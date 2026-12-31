@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:phantom",
+  "mode": "D",
+  "seat_limit": 1,
+  "requires_validation": true,
+  "seat_plan": "1? aérea (tamanho natural existente)",
+  "care_plan": "Condições noturnas, materiais apropriados, pacificar",
+  "role_plan": "Voo veloz e planeio; sol letal como Vanilla",
+  "creation_plan": "I: criação noturna rara, sem explorar insomnia"
+}

@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary
+*.png binary
+*.zip binary
+evidence/*/telemetry/*.csv -text -diff
+evidence/summary.json -text

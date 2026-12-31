@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:evoker",
+  "mode": "A",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Esmeraldas/totens, rendição e aliança difícil",
+  "role_plan": "Invocação limitada, presas filtradas",
+  "creation_plan": "B/ I de renovação da aliança conforme coerência; sem farm de totem"
+}

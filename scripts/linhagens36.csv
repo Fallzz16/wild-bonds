@@ -1,0 +1,8 @@
+id;nome;base;par;gestacao;incubacao;crescimento;pelo;marca;detalhe;padrao;aparencia
+dromodonte;Dromodonte;camel;hoglin;4;6;8;ae6c44;553030;f3d09b;streak;pescoço de crina curta, presas curvas e cascos fendidos
+fortaleza;Fortaleza;camel;iron_golem;4;6;9;9aa9ac;374654;dbad54;mail;corcova blindada, gola de aço e trepadeira florida
+miragem;Miragem;camel;strider;4;6;8;d5834c;783840;ffda83;dunes;véu de cerdas douradas e cauda de pincel
+couracado;Couraçado;hoglin;iron_golem;5;7;9;819496;2e3841;d6a24e;mail;presas de marfim com aros e placas de ferro sobre os ombros
+magmauro;Magmauro;hoglin;strider;4;6;8;8d3c30;342431;ff9a39;ember;crista de rocha vulcânica e presas de obsidiana
+fornalha;Fornalha;strider;iron_golem;5;7;9;60616a;252635;ff9d47;mail;fornalha com grelha de ferro, sobrancelhas de cobre e cerdas articuladas
+geiser;Gêiser;dolphin;strider;4;6;8;4d9eab;244960;ffc274;streak;nadadeiras em leque, cerdas de cobre e duas chaminés hidrotermais

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:vex",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Pacificar e manter vínculo mágico com evocador/itens",
+  "role_plan": "Defesa aérea limitada; vínculo não torna invocação infinita",
+  "creation_plan": "I: invocação sob limite, origem e duração explícitas"
+}

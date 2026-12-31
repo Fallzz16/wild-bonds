@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "wildbonds:sun_crown"
+    },
+    "title": "Primeira aurora",
+    "description": "Desperte o Solarca com a Coroa da aurora.",
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "wildbonds:family/bond"
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:mooshroom",
+  "mode": "D",
+  "seat_limit": 1,
+  "requires_validation": true,
+  "seat_plan": "1? terrestre",
+  "care_plan": "Trigo, preservar variante",
+  "role_plan": "Leite/sopa, carga leve",
+  "creation_plan": "Vn"
+}

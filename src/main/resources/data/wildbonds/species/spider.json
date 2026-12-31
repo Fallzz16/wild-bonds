@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:spider",
+  "mode": "D",
+  "seat_limit": 1,
+  "requires_validation": false,
+  "seat_plan": "1 terrestre/parede",
+  "care_plan": "Alimentação de artrópode, pacificar e habitat",
+  "role_plan": "Escalada vertical, corpo/patas e câmera 3D",
+  "creation_plan": "B"
+}

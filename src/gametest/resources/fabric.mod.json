@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "wildbonds-qa",
+  "version": "0.3.0-alpha.1",
+  "name": "Wild Bonds • GameTests",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-gametest": ["dev.wildbonds.persistence.FoundationGameTests","dev.wildbonds.persistence.BondGameTests","dev.wildbonds.persistence.RanchTests"]
+  },
+  "depends": { "wildbonds": "*" }
+}

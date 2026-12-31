@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:pig",
+  "mode": "V/D",
+  "seat_limit": 1,
+  "requires_validation": false,
+  "seat_plan": "1 terrestre",
+  "care_plan": "Cenoura e convivência; manter sela Vanilla",
+  "role_plan": "Exploração simples",
+  "creation_plan": "Vn"
+}

@@ -1,0 +1,19 @@
+{
+  "display": {
+    "icon": {
+      "id": "wildbonds:egg_basket"
+    },
+    "title": "A família cresceu",
+    "description": "Acompanhe o nascimento de um filhote.",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "parent": "wildbonds:family/bond"
+}

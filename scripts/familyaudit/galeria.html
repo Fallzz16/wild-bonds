@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Wild Bonds · Famílias visuais</title>
+<style>
+:root{--paper:#f7f2e4;--ink:#183932;--muted:#51665a;--teal:#123d36;--line:#c6c9ae;--gold:#edbd68;--sage:#e0e5d6;--rust:#904627}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:#eee9d9;font:16px/1.45 'Segoe UI',sans-serif}
+button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}
+button,select,input{border:1px solid var(--line);border-radius:5px;background:var(--paper);padding:8px 13px}
+button:hover,select:hover{border-color:#426450}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #cf8435;outline-offset:2px}
+button:disabled{opacity:.5;cursor:default}
+main,.wrap{width:min(1500px,93%);margin:auto}
+header{color:var(--paper);background:var(--teal);border-top:5px solid var(--gold);border-bottom:1px solid #092c26}
+header .wrap,.row,.bar,.switch,.hero,.detailHead,.navigate{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header .wrap{padding:26px 0 27px}
+.eyebrow,.num,label,.flag,.small{font:600 12px/1.4 'Consolas',monospace;letter-spacing:.08em;text-transform:uppercase}
+.eyebrow{color:var(--gold);display:flex;align-items:center;gap:12px;letter-spacing:.16em}
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3,.card b{font-family:Georgia,serif}
+h1{font-size:clamp(36px,4.2vw,64px);line-height:1.16;font-weight:normal;margin:8px 0}
+header p{color:#cddbc9;font-size:15px}
+.hero{flex-wrap:nowrap;gap:4px;margin:0 2px}
+.hero button{padding:0 0 6px;width:140px;font-size:13px;color:var(--paper);border:1px solid #689186;background:#1e5146;overflow:hidden}
+.hero img{width:100%;display:block;background:var(--sage);margin-bottom:5px}
+.hero button:hover{border-color:var(--gold)}
+nav{display:flex;gap:7px;margin:22px 0 18px;flex-wrap:wrap}
+nav button{font-weight:600;font-size:14px}
+nav button:first-child{margin-right:4px}
+button[aria-pressed=true]{background:var(--teal);color:var(--paper);border-color:var(--teal)}
+.controls{background:var(--paper);padding:16px;border:1px solid var(--line);border-radius:7px}
+.filters{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr auto;gap:12px;align-items:end}
+label{color:var(--muted);display:block}
+input,select{width:100%;min-width:0;background:#fffdf6;margin-top:6px;font:15px 'Segoe UI',sans-serif;letter-spacing:normal}
+#clear{font-size:15px;color:var(--rust)}
+.bar{margin:18px 0 15px}
+.bar h2{font-size:23px;line-height:1.3}
+#hint,footer,.caption,.sub{color:var(--muted);font-size:14px}
+.switch{gap:10px}
+.switch span{display:flex}
+.switch button{font-size:14px;padding:7px 13px;border-radius:5px 0 0 5px}
+.switch button+button{border-radius:0 5px 5px 0}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,238px),1fr));gap:16px}
+.card{padding:0;position:relative;overflow:hidden;display:flex;flex-direction:column;text-align:left;box-shadow:0 2px 0 #23473412;transition:box-shadow .14s,transform .14s}
+.card:hover{transform:translateY(-2px);box-shadow:0 4px 12px #14382c25}
+.card img{width:100%;display:block;aspect-ratio:4/3;background:var(--sage)}
+.card .info{display:flex;flex-direction:column;padding:12px 15px 15px;border-top:1px solid var(--line);width:100%;flex:1}
+.card b{font-size:23px;line-height:1.25;overflow-wrap:anywhere}
+.card .cross{font-size:14px;margin:3px 0 11px;flex:1;color:var(--muted)}
+.card .bottom{display:flex;justify-content:space-between;align-items:center;gap:5px;border-top:1px dashed var(--line);padding-top:10px;font-size:14px}
+.num{color:var(--muted);font-size:11px}
+.flag{font-size:11px;letter-spacing:.04em;color:var(--rust)}
+.top{display:flex;justify-content:space-between;align-items:center;width:100%;background:var(--sage);padding:9px 13px 0}
+#more{display:block;margin:22px auto;padding:10px 25px}
+[hidden]{display:none!important}
+footer{border-top:1px solid var(--line);padding:22px 0 35px;margin-top:22px}
+dialog{width:min(1050px,96vw);padding:0;border-radius:10px;border:1px solid #427062;background:var(--paper);color:var(--ink);max-height:95dvh;overscroll-behavior:contain}
+dialog::backdrop{background:#081c19ca}
+.detailHead{position:sticky;top:0;z-index:1;padding:14px 22px;color:var(--paper);background:var(--teal);flex-wrap:nowrap}
+.detailHead h2{font-size:clamp(20px,3vw,32px);line-height:1.2}
+.detailHead button{color:var(--paper);border-color:#72a194;background:transparent;padding:4px 12px;font-size:22px}
+.detailHead small{color:var(--gold)}
+.detailBody{padding:18px 22px}
+.portraits,.descriptions{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.portraits img{display:block;width:100%;aspect-ratio:4/3;border-radius:5px;background:var(--sage)}
+figcaption{display:flex;align-items:center;justify-content:space-between;padding:5px 1px}
+a{color:#246554;text-underline-offset:3px;font-size:14px}
+.descriptions{gap:25px;margin:15px 0}
+h3{font-size:22px;margin-bottom:6px;line-height:1.3}
+.parent{display:flex;gap:12px;align-items:center;margin:9px 0}
+.parent img{width:80px;background:var(--sage);border-radius:4px}
+.parent span{display:block;font-size:14px;color:var(--muted)}
+.notice{background:#f2dfb7;color:#69431d;padding:9px 12px;border-left:3px solid #bf8539;margin-top:9px;font-size:14px}
+.navigate{border-top:1px solid var(--line);padding-top:13px}
+.sub{margin-top:8px}
+#grid:empty:after{content:'Nenhuma ficha encontrada. Limpe os filtros para consultar todas as famílias.';grid-column:1/-1;padding:30px 0}
+@media(max-width:1000px){.hero button{width:100px}.filters{grid-template-columns:1fr 1fr}.filters label:first-child{grid-column:1/-1}.filters button{justify-self:start}}
+@media(max-width:800px){.hero{display:none}.descriptions{grid-template-columns:1fr;gap:12px}#grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card b{font-size:19px}.card .info{padding:11px}.card .bottom{font-size:13px;flex-wrap:wrap}.switch button{padding:8px}.bar h2{font-size:21px}.detailBody{padding:12px}figcaption,.caption{font-size:13px}figcaption{flex-wrap:wrap}.navigate button{font-size:14px;padding:7px}.top{padding:7px 8px 0;flex-wrap:wrap}.flag{font-size:10px}}
+@media(max-width:420px){.filters{grid-template-columns:1fr}.portraits{gap:7px}.detailHead{padding:10px}.switch{gap:5px}}
+</style>
+<header><div class="wrap"><div>
+<div class="eyebrow"><svg aria-hidden="true" width="29" height="25" viewBox="0 0 12 10" fill="currentColor" shape-rendering="crispEdges"><path d="M0 2h2v3H0zM3 0h2v3H3zM7 0h2v3H7zM10 2h2v3h-2zM4 4h4v2h2v4H7V9H5v1H2V6h2z"/></svg>Wild Bonds &nbsp;·&nbsp; WB-A01</div>
+<h1>Famílias visuais</h1>
+<p>30 grupos &nbsp;·&nbsp; 435 pares &nbsp;·&nbsp; 440 híbridos registrados &nbsp;·&nbsp; 1.834 fotos</p>
+</div><div class="hero" id="hero"></div></div></header>
+<main>
+<nav id="tabs" aria-label="Coleções">
+<button data-tab="all">Todos os híbridos</button><button data-tab="frog">Cruzas com sapo</button><button data-tab="jump">Grupo sapo</button><button data-tab="review">Rever salto</button><button data-tab="check">Conferir encaixes</button><button data-tab="ref">Progenitores e Ferrabrás</button>
+</nav>
+<div class="controls"><div class="filters">
+<label>Busca<input id="search" type="search" placeholder="Nome, cruza, ingrediente ou ID" autocomplete="off"></label>
+<label>Grupo visual<select id="group"><option value="">Todos os grupos</option></select></label>
+<label>Progenitor<select id="parent"><option value="">Qualquer progenitor</option></select></label>
+<label>Resultado<select id="kind"><option value="">Todas as formas</option></select></label>
+<button id="clear">Limpar</button></div></div>
+<div class="bar"><div><h2 id="count" aria-live="polite"></h2><div id="hint"></div></div>
+<div class="switch"><span id="age"><button data-age="">Adulto</button><button data-age="-filhote">Filhote</button></span><span id="angle"><button data-view="">Três quartos</button><button data-view="-frente">Frente</button></span></div></div>
+<div id="grid"></div><button id="more">Mostrar mais</button>
+<footer>As 443 fichas de híbridos incluem três formas naturais que compartilham o registro com suas versões épicas. Cada retrato tem enquadramento próprio. A classificação sugere movimentos a partir da anatomia. As fotos mostram poses estáticas do cliente, sem avaliação da marcha ou da IK em movimento.</footer>
+</main>
+<dialog id="modal" aria-labelledby="title"><div class="detailHead"><div><small id="serial" class="small"></small><h2 id="title"></h2></div><button id="close" aria-label="Fechar">×</button></div><div class="detailBody"><div id="detail"></div><div class="navigate"><button id="prev">← Anterior</button><button id="turn">Mudar ângulo</button><button id="next">Próximo →</button></div></div></dialog>
+<!--FOTOS-->
+<script>
+const entries=/*FICHAS*/, profiles=/*GRUPOS*/;
+const $=id=>document.getElementById(id), byKey=Object.fromEntries(entries.map(e=>[e.key,e]));
+const label=g=>profiles[g]?.name||'Mecânico';
+const fmt=n=>String(n).padStart(3,'0');
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
+const fold=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
+const png=key=>'data:image/png;base64,'+$('png-'+key).textContent;
+const photo=(key,alt)=>`<img alt="${esc(alt)}" data-key="${key}" width="640" height="480" style="height:auto">`;
+function hydrate(el){el.querySelectorAll('img[data-key]').forEach(im=>im.src=png(im.dataset.key))}
+let results=[],tab='all',age='',view='',visible=0,list=[],pos=0,side='';
+for(const e of entries){
+ e.words=fold([e.name,e.key,e.id,e.category,e.cross,e.gift,...e.parents,...e.parents.map(p=>profiles[p].food)].join(' '));
+}
+for(const k of Object.keys(profiles).sort((a,b)=>label(a).localeCompare(label(b),'pt-BR'))){
+ $('group').add(new Option(label(k)+' · '+entries.filter(e=>e.parents.length&&e.group===k).length,k));
+ $('parent').add(new Option(label(k),k));
+}
+for(const k of ['Comum','Natural','Épico','Épico marinho']) $('kind').add(new Option(k,k));
+for(const k of ['charco','pantano','eco']){
+ const b=document.createElement('button');
+ b.innerHTML=photo(k,byKey[k].name)+esc(byKey[k].name);
+ b.title='Ver ficha · '+byKey[k].cross;
+ b.onclick=()=>openCard(k,entries.filter(e=>e.parents.includes('frog')));
+ $('hero').append(b);
+}
+hydrate($('hero'));
+function setTab(t){
+ tab=t;
+ for(const field of ['group','parent','kind','search'])$(field).value='';
+ if(t==='frog')$('parent').value='frog';
+ if(t==='jump')$('group').value='frog';
+ if(t==='ref')age='';
+ refresh();
+}
+function press(el,v){el.setAttribute('aria-pressed',String(v))}
+function refresh(keep=false){
+ const g=$('group').value,p=$('parent').value,k=$('kind').value,ref=tab==='ref';
+ const terms=fold($('search').value).split(' ');
+ results=entries.filter(e=>(ref?!e.parents.length:e.parents.length)&&(!g||e.group===g)&&(!p||e.parents.includes(p))&&
+    (!k||e.category===k)&&(tab!=='check'||e.check)&&(tab!=='review'||e.review)&&terms.every(t=>e.words.includes(t)));
+ $('count').textContent=results.length+(results.length===1?' ficha':' fichas')+
+    (g?' · '+label(g):'')+(p?' · com '+label(p).toLowerCase():'');
+ $('hint').textContent=ref?'30 progenitores adultos e uma montaria mecânica.':tab==='check'?'Frestas aparentes na vista oblíqua adulta. Compare os dois ângulos.':
+   tab==='review'?'A regra atual de salto inclui estas formas de outros grupos.':
+   g?profiles[g].feature+'.':p?'Compare o mesmo progenitor em diferentes grupos visuais.':'Abra uma ficha para comparar as idades, ver os pais e consultar a cruza.';
+ for(const b of $('tabs').children)press(b,b.dataset.tab===tab);
+ for(const b of $('age').children)press(b,b.dataset.age===age);
+ for(const b of $('angle').children)press(b,b.dataset.view===view);
+ $('age').hidden=ref;
+ for(const field of ['group','parent','kind'])$(field).disabled=ref;
+ const n=keep?Math.max(visible,30):30;
+ visible=0;
+ $('grid').replaceChildren();
+ append(n);
+}
+function append(n){
+ const end=Math.min(visible+n,results.length),part=document.createDocumentFragment();
+ for(const e of results.slice(visible,end)){
+  const b=document.createElement('button');
+  b.className='card';
+  const mark=e.check?'Encaixe':e.review?'Salto':e.category==='Comum'?'':e.category;
+  b.innerHTML=`<span class="top"><span class="num">#${fmt(e.i)}</span><span class="flag">${mark}</span></span>
+    ${photo(e.key+age+view,e.name)}<span class="info"><b>${esc(e.name)}</b>
+    <span class="cross">${esc(e.cross|| (e.group?profiles[e.group].food:'Sem cruza'))}</span>
+    <span class="bottom"><strong>${e.parents.length?'Grupo · '+label(e.group):'Referência'}</strong><span aria-hidden="true">↗</span></span></span>`;
+  b.onclick=()=>openCard(e.key,results);
+  part.appendChild(b);
+ }
+ hydrate(part);$('grid').append(part);
+ visible=end;
+ $('more').hidden=end===results.length;
+ $('more').textContent='Mostrar mais · '+end+' de '+results.length;
+}
+function openCard(k,group){
+ list=group;pos=list.findIndex(e=>e.key===k);side=view;
+ draw();$('modal').showModal();$('modal').scrollTop=0;
+}
+function draw(){
+ const e=list[pos],h=e.parents.length,pr=profiles[e.group];
+ $('title').textContent=e.name;
+ $('serial').textContent='#'+fmt(e.i)+' · '+e.category+' · '+(side?'Frente':'Três quartos');
+ const angles=h?['','-filhote']:['','-frente'];
+ const pictures=angles.map(x=>{
+    const k=e.key+x+(h?side:''),name=h?(x?'Filhote':'Adulto'):(x?'Frente':'Três quartos');
+    return `<figure>${photo(k,e.name+' · '+name)}<figcaption><strong>${name}</strong><a data-png="${k}" download="${k}.png">Baixar PNG</a></figcaption></figure>`;
+ }).join('');
+ const parents=e.parents.map(p=>`<div class="parent">${photo(p,label(p))}<div><b>${label(p)}</b><span>${profiles[p].food}</span></div></div>`).join('');
+ const gift=e.gift?`<div class="notice">${e.gift.startsWith('Sem')?e.gift:'Antes da cruza, em pé, faça a oferta ao adulto indicado.<br><strong>'+e.gift+'</strong>'}</div>`:'';
+ const review=e.review?'<div class="notice">O modelo entra na regra atual de salto por ter sapo ou coelho na cruza. Rever os apoios no ciclo de marcha.</div>':'';
+ $('detail').innerHTML=`<div class="portraits">${pictures}</div><div class="descriptions">
+  <section><h3>${h?'Grupo · '+label(e.group):e.category}</h3>
+    <p>${esc(e.note||pr.feature+'.')}</p><p class="sub">${h?'Movimento sugerido':'Movimento de referência'} · <b>${e.gait}</b></p>
+    <p class="sub">Registro · ${e.id} &nbsp; / &nbsp; Base do retrato · ${e.base}</p>${review}</section>
+  <section>${h?'<h3>'+e.cross+'</h3>'+parents+gift:pr?'<h3>Ingrediente da cruza</h3>'+pr.food:'<h3>Ferrabrás</h3>Referência de construção mecânica.'}</section></div>`;
+ hydrate($('detail'));
+ for(const a of $('detail').querySelectorAll('[data-png]'))a.href=png(a.dataset.png);
+ $('prev').disabled=$('next').disabled=list.length<2;
+ $('turn').hidden=!h;
+ $('turn').textContent=side?'Ver três quartos':'Ver frente';
+}
+function move(d){pos=(pos+d+list.length)%list.length;draw();$('modal').scrollTop=0}
+$('close').onclick=()=>$('modal').close();
+$('modal').onkeydown=e=>{if(e.key==='ArrowLeft')move(-1);if(e.key==='ArrowRight')move(1)};
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);
+$('turn').onclick=()=>{side=side?'':'-frente';draw()};
+$('more').onclick=()=>append(30);
+$('search').oninput=()=>refresh();
+for(const k of ['group','parent','kind'])$(k).onchange=()=>{if(tab==='jump'||tab==='frog')tab='all';refresh()};
+for(const b of $('tabs').children)b.onclick=()=>{if(b.dataset.tab==='check'){age='';view=''}setTab(b.dataset.tab)};
+for(const b of $('age').children)b.onclick=()=>{age=b.dataset.age;refresh(true)};
+for(const b of $('angle').children)b.onclick=()=>{view=b.dataset.view;refresh(true)};
+$('clear').onclick=()=>setTab('all');
+setTab('all');
+</script>
+</html>

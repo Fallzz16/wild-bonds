@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:squid",
+  "mode": "D",
+  "seat_limit": 1,
+  "requires_validation": true,
+  "seat_plan": "1? aquática",
+  "care_plan": "Alimento aquático",
+  "role_plan": "Propulsão e tinta defensiva",
+  "creation_plan": "B"
+}

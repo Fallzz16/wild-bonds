@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:guardian",
+  "mode": "D",
+  "seat_limit": 1,
+  "requires_validation": true,
+  "seat_plan": "1? aquática",
+  "care_plan": "Materiais marinhos, pacificação em água",
+  "role_plan": "Raio defensivo",
+  "creation_plan": "I: criação marinha limitada"
+}

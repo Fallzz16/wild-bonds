@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:paper"
+          }
+        ]
+      }
+    },
+    "known": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "wildbonds:marcador_flor"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "book",
+      "known"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wildbonds:marcador_flor"
+    ]
+  }
+}

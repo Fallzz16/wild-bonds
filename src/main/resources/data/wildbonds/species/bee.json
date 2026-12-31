@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:bee",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Flores, colmeia, convivência pacífica",
+  "role_plan": "Polinizar, defesa natural limitada",
+  "creation_plan": "Vn"
+}

@@ -1,0 +1,17 @@
+gradle.projectsEvaluated {
+    def p=gradle.rootProject
+    p.tasks.named("compileBenchJava").configure { options.incremental=false }
+    p.sourceSets.bench.java.setSrcDirs([p.file('scripts/epicos123/java')])
+    p.sourceSets.bench.compileClasspath += p.sourceSets.client.output
+    p.tasks.named('runBenchmark').configure {
+        systemProperty 'wb.mesh.audit','true'
+        systemProperty 'wildbonds.coats','false'
+        if(p.hasProperty('cases'))systemProperty 'wb.cases',p.property('cases')
+
+
+        systemProperty 'wb.rider',p.findProperty('rider') ?: 'false'
+        doFirst {
+            setArgs(getArgs().collect{it=='1920'?'640':it=='1080'?'480':it})
+        }
+    }
+}

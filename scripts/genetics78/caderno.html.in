@@ -1,0 +1,20 @@
+<!doctype html><html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wild Bonds · Caderno de linhagens</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#102520;color:#fbf5db;font:16px/1.5 system-ui}main{width:min(1040px,94vw);margin:3vh auto}header,.line,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header,.line{justify-content:space-between}small,b{color:#edc582;letter-spacing:.1em;font-weight:bold}h1{font:normal clamp(30px,5vw,54px) Georgia;margin:.1em 0 .35em}button,select{background:#213e36;color:inherit;border:1px solid #496458;border-radius:8px;font:inherit;padding:6px 12px;cursor:pointer}button:hover,button[aria-pressed=true],strong{color:#14271f;background:#edc582}figure{position:relative;margin:16px 0 6px;overflow:hidden;border-radius:12px;background:#243d32}img{display:block;width:100%}#after{position:absolute;inset:0}input{width:100%;accent-color:#edc582;cursor:ew-resize}p{color:#c1d5c8;margin:8px 0 16px}section{background:#1b352e;padding:18px;border-radius:12px}strong{padding:5px 14px;border-radius:8px}h2{font:normal 26px Georgia;margin:0 0 10px}code{color:#edc582}label{display:flex;align-items:center;gap:6px}footer{padding:16px 0;color:#b4c6bb}
+</style><main><header><small>WILD BONDS &nbsp; / &nbsp; ALPHA 78</small><small id="page"></small></header><h1>Caderno de linhagens</h1><nav></nav>
+<figure><img id="base" alt="Aparência com variações desligadas"><img id="after" alt="Três exemplares selecionados por pigmentação"></figure>
+<div class="line"><span>Sem variações</span><b id="species"></b><span>Com variações</span></div><input type="range" min="0" max="100" value="100" aria-label="Porcentagem da cena com variações">
+<p>Arraste a barra para comparar duas capturas do jogo. Da esquerda para a direita, um exemplar melânico, um natural e um albino. Escolhi os três de propósito. As poses podem variar entre as capturas.</p>
+<section><h2>O que os pais podem transmitir?</h2>
+<div class="line"><label>Ramo I <select></select></label> × <label>Ramo II <select></select></label><strong></strong></div>
+<p>Chance por filhote de receber duas cópias do gene recessivo escolhido, por exemplo, o de melanismo. A conta considera apenas a herança, antes de mutações e da prioridade entre cores. Os pais precisam ser compatíveis.</p>
+Aponte para o animal e use <code>/vinculos dna</code> para descobrir o que ele carrega.</section><footer>WB-A01 &nbsp; · &nbsp; Minecraft Java 1.21.1 &nbsp; · &nbsp; Protocolo 48</footer></main>
+<script>
+const names=['Guará','Micélia','Pégaso','Fênix','Jaguaranha','Selva','Sentinela'], photos=PHOTOS;
+const el=s=>document.querySelector(s),bar=el('input');
+function select(i){el('#base').src=photos[i][0];el('#after').src=photos[i][1];el('#page').textContent='0'+(i+1)+' / 07';el('#species').textContent=names[i];document.querySelectorAll('button').forEach((b,j)=>b.setAttribute('aria-pressed',i===j))}
+names.forEach((n,i)=>{const b=document.createElement('button');b.textContent=n;b.onclick=()=>select(i);el('nav').append(b)});
+bar.oninput=()=>el('#after').style.clipPath='inset(0 '+(100-bar.value)+'% 0 0)';
+const parents=[...document.querySelectorAll('select')];function odds(){el('strong').textContent=parents[0].selectedIndex*parents[1].selectedIndex*25+'%'}
+parents.forEach(p=>{['Sem cópia','Portador','Duas cópias'].forEach(v=>p.add(new Option(v)));p.selectedIndex=1;p.onchange=odds});odds();select(0);bar.oninput()
+</script></html>

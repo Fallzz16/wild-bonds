@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:magma_cube",
+  "mode": "D",
+  "seat_limit": 1,
+  "requires_validation": true,
+  "seat_plan": "0 ou 1? se grande",
+  "care_plan": "Material do Nether e calor",
+  "role_plan": "Saltos e lava, sem imunidade extra do jogador",
+  "creation_plan": "I: divisão/criação limitada; nunca duplicar propriedade/inventário"
+}

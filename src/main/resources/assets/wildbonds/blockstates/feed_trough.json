@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "portions=0": {
+      "model": "wildbonds:block/feed_trough"
+    },
+    "portions=1": {
+      "model": "wildbonds:block/feed_trough_1"
+    },
+    "portions=2": {
+      "model": "wildbonds:block/feed_trough_2"
+    },
+    "portions=3": {
+      "model": "wildbonds:block/feed_trough_3"
+    }
+  }
+}

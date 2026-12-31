@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:cat",
+  "mode": "V",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Peixe cru; preservar tame",
+  "role_plan": "Afugentar Creepers, presentes",
+  "creation_plan": "Vn"
+}

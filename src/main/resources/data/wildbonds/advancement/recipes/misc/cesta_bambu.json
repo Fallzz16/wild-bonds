@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "book": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:bamboo"
+          }
+        ]
+      }
+    },
+    "known": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "wildbonds:cesta_bambu"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "book",
+      "known"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "wildbonds:cesta_bambu"
+    ]
+  }
+}

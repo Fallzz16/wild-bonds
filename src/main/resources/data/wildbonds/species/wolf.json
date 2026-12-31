@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:wolf",
+  "mode": "V",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Osso, tame original",
+  "role_plan": "Proteção e caça, armadura Vanilla",
+  "creation_plan": "Vn"
+}

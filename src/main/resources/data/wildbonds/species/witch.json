@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:witch",
+  "mode": "A",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Materiais de alquimia, pacto",
+  "role_plan": "Suporte com poções seguras; cura de aliados válida",
+  "creation_plan": "B/I: transformação ou aliança coerente"
+}

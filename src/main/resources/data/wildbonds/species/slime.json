@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:slime",
+  "mode": "D",
+  "seat_limit": 1,
+  "requires_validation": true,
+  "seat_plan": "0 ou 1? se grande",
+  "care_plan": "Bola de slime",
+  "role_plan": "Salto/amortecimento calibrado, sem dano indevido",
+  "creation_plan": "I: divisão ou criação; uma identidade e inventário, descendentes controlados"
+}

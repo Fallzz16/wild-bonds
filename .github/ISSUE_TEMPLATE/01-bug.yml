@@ -1,0 +1,40 @@
+name: Relatar um problema
+description: Falhas reproduzíveis, incompatibilidade, erro visual ou perda de desempenho
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Para vulnerabilidades ou duplicação explorável, use Security em vez de publicar aqui. Remova dados pessoais e segredos dos registros."
+  - type: input
+    id: build
+    attributes:
+      label: Versões do Wild Bonds, Minecraft, Loader, Fabric API e Java
+      placeholder: "Alpha 137, Minecraft 1.21.1, Loader 0.16.14, Fabric API 0.115.6, Java 21"
+    validations:
+      required: true
+  - type: dropdown
+    id: env
+    attributes:
+      label: Onde acontece?
+      options: ["Jogo individual", "Servidor dedicado", "LAN", "Na inicialização", "Outro"]
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para reproduzir
+      description: Informe animal, idade, equipamento, terreno e outros mods relevantes. Use um mundo de teste.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: O que você esperava e o que aconteceu?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidência opcional
+      description: Cole o trecho relevante do log sem nomes, caminhos pessoais, endereços ou tokens. Imagens e vídeos curtos ajudam.

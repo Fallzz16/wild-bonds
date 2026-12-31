@@ -1,0 +1,51 @@
+id;nome;base;par;gestacao;incubacao;crescimento;pelo;marca;detalhe;padrao;aparencia
+novelo;Novelo;cow;sheep;3;5;7;f0dfbd;6b5651;b78968;fleece;casaco de cachos e topete sobre os olhos
+capriao;Caprião;cow;goat;3;5;7;a66a44;473736;e8d4a6;saddle;chifres de íbex e barbicha de duas pontas
+malhado;Malhado;cow;pig;3;5;7;e4ad88;673b32;e5c4a6;pied;focinho rosado e orelhas de leitão
+jabuboi;Jabuboi;cow;turtle;3;5;7;b59057;405d49;d2a95d;scutes;placas baixas sobre os flancos
+cupim;Cupim;cow;camel;3;5;7;c78748;5d3b31;efc484;dunes;cupim alto e papada de zebu
+pompom;Pompom;pig;sheep;3;5;7;f4d9c3;986452;d29a8d;fleece;lã de pêssego e rabinho enrolado
+torresmo;Torresmo;pig;goat;3;5;7;ac6747;503435;e4b569;streak;presas curtas e chifres em gancho
+couraca;Couraça;pig;turtle;3;5;7;8b8e66;384941;c8a766;scutes;casco abaulado e pés palmados
+pintado;Pintado;pig;mooshroom;3;5;7;a04336;5e3027;fce6bd;pied;cogumelos pequenos e franja creme
+queixada;Queixada;pig;hoglin;4;6;8;744942;32262d;dcb286;saddle;mandíbula quadrada e presas largas
+floco;Floco;goat;sheep;3;5;7;e8e2cf;796964;b79680;fleece;orelhas caídas e chifres de carneiro
+bambui;Bambuí;goat;panda;3;5;7;efe0bd;3d3332;877054;bib;máscara arredondada e meias escuras
+quelina;Quelina;goat;turtle;3;5;7;a89b6e;415c46;e1b775;scutes;escamas da nuca à garupa
+amanita;Amanita;goat;mooshroom;3;5;7;b2473a;4b2b2c;f5daac;pied;chifres marfim e boina salpicada
+camurca;Camurça;goat;camel;3;5;7;c99a65;643a31;f1cf90;dunes;orelhas estreitas e corcova de pelo
+mimoso;Mimoso;panda;cow;3;5;7;e7dac0;564239;a87957;pied;focinho de bezerro e chifres rombudos
+goiaba;Goiaba;panda;pig;3;5;7;e2aa90;784444;f5d2b0;bib;nariz cor de goiaba e cauda espiral
+merengue;Merengue;panda;sheep;3;5;7;f8efd1;7b6459;cda476;fleece;gola redonda e patas de chocolate
+cagado;Cágado;panda;turtle;3;5;7;bbb88c;375b4b;d5b360;scutes;casco de placas concêntricas
+canela;Canela;panda;mooshroom;3;5;7;c76a43;633732;f4cd92;spots;orelhas de canela e cogumelos cor de mel
+ruao;Ruão;horse;mooshroom;3;5;7;a74739;502d32;f7dcaf;pied;manchas largas e cogumelos na garupa
+domino;Dominó;horse;panda;3;5;7;e4ddc9;292830;a58a70;bib;máscara de panda e crina bipartida
+cascote;Cascote;horse;turtle;3;5;7;788d70;394e40;c8a262;scutes;crina de placas e cauda chata
+boreal;Boreal;horse;polar_bear;4;6;8;d6dfe3;545e6a;f5f0d9;winter;peito peludo e patas largas
+samambaia;Samambaia;horse;sniffer;4;6;8;965b41;415932;cab866;streak;crina de folhas e focinho de anta
+bisao;Bisão;polar_bear;cow;4;6;8;69473a;33292c;dbab73;saddle;cernelha alta e chifres voltados para cima
+cogurso;Cogurso;polar_bear;mooshroom;4;6;8;86352e;48312d;f7dec4;pied;colar de cogumelos e patas creme
+dromurso;Dromurso;polar_bear;camel;4;6;8;c49057;754733;f3d296;dunes;ombros altos e orelhas redondas
+fucudo;Fuçudo;polar_bear;pig;4;6;8;bd806e;62443f;e3b996;streak;focinho de porco selvagem e unhas claras
+musgoso;Musgoso;polar_bear;sniffer;4;6;8;855340;4b6036;c6b65c;moss;jardim de samambaias e nariz largo
+pelucia;Pelúcia;spider;panda;3;5;7;e7ded1;39313b;ba8b7a;bib;oito patinhas pretas e orelhas arredondadas
+malha;Malha;spider;cow;3;5;7;ab694a;493137;ebdac2;pied;abdome malhado e cornos curtos
+navalha;Navalha;spider;hoglin;4;6;8;814241;30242d;e4bb82;streak;quelíceras enormes e crista espetada
+nevasca;Nevasca;spider;polar_bear;4;6;8;e0eced;778791;a9c7ce;winter;patas felpudas e máscara de neve
+trotadora;Trotadora;spider;horse;3;5;7;986047;422c27;f3c795;saddle;crina de seda e ponta das patas em casco
+barranco;Barranco;ravager;cow;4;6;9;775043;392824;e5c493;pied;chifres de touro e pescoço maciço
+carneirao;Carneirão;ravager;sheep;4;6;9;d1bda0;504043;f2e2b9;fleece;chifres em espiral e ombreiras de lã
+quebranta;Quebranta;ravager;hoglin;4;6;9;864a42;392830;edc494;streak;presas de javali e crina preta
+brumoso;Brumoso;ravager;panda;4;6;9;d7cfbd;39353a;9a795d;bib;rosto de panda e antebraços negros
+geleiro;Geleiro;ravager;polar_bear;4;6;9;c4d3d3;596574;f1e8cd;winter;garras largas e juba glacial
+algodao;Algodão;sniffer;sheep;4;6;8;e3ceb6;95735e;f5e6cd;fleece;manto de lã e focinho de cordeiro
+chifrudo;Chifrudo;sniffer;goat;4;6;8;976b4e;514133;e1c68b;saddle;chifres longos e barba trançada
+terrario;Terrário;sniffer;turtle;4;6;8;92734a;456047;d9ae5d;scutes;casco em degraus com brotos
+campino;Campino;sniffer;cow;4;6;8;c6a27b;694232;efe0c4;pied;chifres laterais e narinas de boi
+javardo;Javardo;sniffer;hoglin;4;6;8;7a413b;3b2b32;e2b77c;streak;crista em escova e mandíbula de javali
+toninha;Toninha;dolphin;panda;4;6;8;e4e6de;273542;718a94;bib;máscara de orca e pontas negras
+hipocampo;Hipocampo;dolphin;horse;4;6;8;4c8282;304956;e9bc77;dunes;crina de nadadeiras e focinho alongado
+boto;Boto;dolphin;pig;4;6;8;e2a29b;9c595e;f2cabb;spots;ventre rosado e nariz achatado
+espuma;Espuma;dolphin;sheep;4;6;8;c2d5d7;566e84;f4edd5;fleece;gola de espuma e nadadeiras curtas
+sargaco;Sargaço;dolphin;sniffer;4;6;8;658978;284f49;c6af56;moss;barbilhões de alga e focinho articulado

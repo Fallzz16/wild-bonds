@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:iron_golem",
+  "mode": "D",
+  "seat_limit": 2,
+  "requires_validation": false,
+  "seat_plan": "2 terrestre, ombros",
+  "care_plan": "Construção, reparo com ferro, pacto de proteção",
+  "role_plan": "Defesa/ataque pesado; transporte em cada ombro",
+  "creation_plan": "I: construção Vanilla + vínculo"
+}

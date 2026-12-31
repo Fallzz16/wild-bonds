@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:zombie_villager",
+  "mode": "D/A",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Pacificar e cuidado; cura Vanilla disponível",
+  "role_plan": "Defesa + potencial aliança quando curado",
+  "creation_plan": "I: conversão/curar preservando identidade"
+}

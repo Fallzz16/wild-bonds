@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:blaze",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Material ígneo, acalmar após enfraquecer",
+  "role_plan": "Projéteis ígneos sem fogo em blocos",
+  "creation_plan": "I: núcleo ígneo raro e vínculo, não spawn grátis"
+}

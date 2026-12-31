@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "wildbonds",
+  "version": "${version}",
+  "name": "Wild Bonds",
+  "description": "Vínculos, reprodução e montarias híbridas. Projeto não oficial de Minecraft, sem associação ou aprovação da Mojang ou Microsoft.",
+  "environment": "*",
+  "mixins": [
+    "wildbonds.mixins.json",
+    {"config": "wildbonds.client.mixins.json", "environment": "client"}
+  ],
+  "license": "LicenseRef-Wild-Bonds-Community-1.0",
+  "entrypoints": {
+    "main": ["dev.wildbonds.core.WildBonds"],
+    "client": ["dev.wildbonds.client.WildBondsClient"]
+  },
+  "depends": {
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabricloader": ">=0.16.14",
+    "fabric-api": ">=0.115.6+1.21.1"
+  }
+}

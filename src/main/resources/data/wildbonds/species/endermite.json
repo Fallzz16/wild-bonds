@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:endermite",
+  "mode": "D",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Material de End",
+  "role_plan": "Alerta/companhia, defesa limitada",
+  "creation_plan": "I: surgimento natural controlado e vínculo"
+}

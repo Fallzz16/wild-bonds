@@ -1,0 +1,33 @@
+{
+  "required": true,
+  "package": "dev.wildbonds.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "FlightKeyboard",
+    "WallCamera",
+    "WallLook",
+    "WallRenderer",
+    "WallRider",
+    "WallLegs",
+    "GroundLegs",
+    "GolemSeat",
+    "AnimalParts",
+    "LlamaParts",
+    "CompanionLayers",
+    "HorseLayers",
+    "PartCubes",
+    "CubeFaces",
+    "HarvestRenderer",
+    "HarvestHand",
+    "ShellInput",
+    "ShellHud",
+    "ShellTerrain",
+    "ShellShadow",
+    "CreativeGroups",
+    "HorsePortrait",
+    "RideHearts"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

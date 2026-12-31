@@ -1,0 +1,12 @@
+gradle.projectsEvaluated {
+    def p=gradle.rootProject
+    p.sourceSets.bench.java.setSrcDirs([p.file('scripts/paircheck/java')])
+    p.sourceSets.bench.compileClasspath += p.sourceSets.client.output
+    p.tasks.named('runBenchmark').configure {
+        if(p.hasProperty('cases'))systemProperty 'wb.cases',p.property('cases')
+        systemProperty 'wb.quality',p.findProperty('quality') ?: '0'
+        doFirst {
+            setArgs(getArgs().collect{it=='1920'?'1680':it=='1080'?'1200':it})
+        }
+    }
+}

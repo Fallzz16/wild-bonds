@@ -1,0 +1,126 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "limit": 16,
+  "candidate_limit": 4,
+  "owner_limits": {},
+  "species": {
+    "bat": {"active_ticks": 1800, "gifts": 5, "cooldown": 300, "health_pct": 100, "calm_ticks": 0},
+    "bee": {"active_ticks": 1200, "gifts": 4, "cooldown": 240, "health_pct": 100, "calm_ticks": 0},
+    "allay": {"active_ticks": 2400, "gifts": 6, "cooldown": 360, "health_pct": 100, "calm_ticks": 0},
+    "phantom": {"active_ticks": 3000, "gifts": 5, "cooldown": 600, "health_pct": 100, "calm_ticks": 0},
+    "ghast": {"active_ticks": 3600, "gifts": 4, "cooldown": 900, "health_pct": 100, "calm_ticks": 0},
+    "cow": {
+      "active_ticks": 24000,
+      "gifts": 6,
+      "cooldown": 600,
+      "health_pct": 100,
+      "calm_ticks": 0
+    },
+    "spider": {
+      "active_ticks": 72000,
+      "gifts": 12,
+      "cooldown": 600,
+      "health_pct": 35,
+      "calm_ticks": 2400
+    },
+    "zombie": {
+      "active_ticks": 96000,
+      "gifts": 16,
+      "cooldown": 600,
+      "health_pct": 30,
+      "calm_ticks": 2400
+    },
+    "dolphin": {
+      "active_ticks": 48000,
+      "gifts": 10,
+      "cooldown": 600,
+      "health_pct": 100,
+      "calm_ticks": 0
+    },
+    "iron_golem": {
+      "active_ticks": 120000,
+      "gifts": 12,
+      "cooldown": 1200,
+      "health_pct": 100,
+      "calm_ticks": 0
+    },
+    "pig": {
+      "active_ticks": 24000,
+      "gifts": 6,
+      "cooldown": 600,
+      "health_pct": 100,
+      "calm_ticks": 0
+    },
+    "panda": {
+      "active_ticks": 48000,
+      "gifts": 10,
+      "cooldown": 600,
+      "health_pct": 100,
+      "calm_ticks": 0
+    },
+    "strider": {
+      "active_ticks": 48000,
+      "gifts": 10,
+      "cooldown": 600,
+      "health_pct": 100,
+      "calm_ticks": 0
+    },
+    "hoglin": {
+      "active_ticks": 96000,
+      "gifts": 16,
+      "cooldown": 600,
+      "health_pct": 30,
+      "calm_ticks": 2400
+    },
+    "ravager": {
+      "active_ticks": 120000,
+      "gifts": 18,
+      "cooldown": 1200,
+      "health_pct": 30,
+      "calm_ticks": 4800
+    },
+    "sniffer": {
+      "active_ticks": 48000,
+      "gifts": 8,
+      "cooldown": 600,
+      "health_pct": 100,
+      "calm_ticks": 0
+    },
+    "mooshroom": {
+      "active_ticks": 24000,
+      "gifts": 6,
+      "cooldown": 600,
+      "health_pct": 100,
+      "calm_ticks": 0
+    },
+    "sheep": {
+      "active_ticks": 24000,
+      "gifts": 6,
+      "cooldown": 600,
+      "health_pct": 100,
+      "calm_ticks": 0
+    },
+    "goat": {
+      "active_ticks": 36000,
+      "gifts": 8,
+      "cooldown": 600,
+      "health_pct": 100,
+      "calm_ticks": 0
+    },
+    "polar_bear": {
+      "active_ticks": 72000,
+      "gifts": 10,
+      "cooldown": 900,
+      "health_pct": 100,
+      "calm_ticks": 0
+    },
+    "turtle": {
+      "active_ticks": 36000,
+      "gifts": 8,
+      "cooldown": 600,
+      "health_pct": 100,
+      "calm_ticks": 0
+    }
+  }
+}

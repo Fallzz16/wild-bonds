@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "entity": "minecraft:wandering_trader",
+  "mode": "A",
+  "seat_limit": 0,
+  "requires_validation": false,
+  "seat_plan": "0",
+  "care_plan": "Comércio e convivência",
+  "role_plan": "Comércio e companhia; controlar despawn e reabastecimento sem exploração",
+  "creation_plan": "I: ciclo comercial, sem fazenda de mercadores"
+}
